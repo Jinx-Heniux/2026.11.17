@@ -1,0 +1,544 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://aienhanced.dev/using-claude-code
+Subject: =?utf-8?Q?How=20to=20actually=20get=20the=20most=20out=20of=20Claude=20Co?=
+ =?utf-8?Q?de=20=E2=80=94=20AI=20Enhanced=20Dev?=
+Date: Mon, 07 Dec 2026 09:24:41 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--8jSKNfGoGKa9UZIhlCoJEROBE93orVulyTRmAu8XGy----"
+
+
+------MultipartBoundary--8jSKNfGoGKa9UZIhlCoJEROBE93orVulyTRmAu8XGy----
+Content-Type: text/html
+Content-ID: <frame-582BF106E20433E2423BEC36500FCDC6@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://aienhanced.dev/using-claude-code
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8">
+   =20
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1">
+    <!--
+      Queues analytics events until the deferred Cflytics script loads and
+      replays them. Present on every stage so a call never throws; only
+      production loads the script (see +layout.svelte).
+    -->
+   =20
+    <link href=3D"https://aienhanced.dev/_app/immutable/assets/Newsreader-V=
+ariable.Be9drdDo.woff2" rel=3D"preload" as=3D"font" type=3D"font/woff2" cro=
+ssorigin=3D"">
+		<link href=3D"https://aienhanced.dev/_app/immutable/assets/Newsreader-Ita=
+lic.CzgG7-LL.woff2" rel=3D"preload" as=3D"font" type=3D"font/woff2" crossor=
+igin=3D"">
+		<link href=3D"https://aienhanced.dev/_app/immutable/assets/Inter-Variable=
+.BC4L4ZtO.woff2" rel=3D"preload" as=3D"font" type=3D"font/woff2" crossorigi=
+n=3D"">
+		<link href=3D"https://aienhanced.dev/_app/immutable/entry/start.DhOTFOwV.=
+js" rel=3D"modulepreload">
+		<link href=3D"https://aienhanced.dev/_app/immutable/entry/payload.DSmR2Fw=
+N.js" rel=3D"modulepreload">
+		<link href=3D"https://aienhanced.dev/_app/immutable/chunks/CRzLMJPS.js" r=
+el=3D"modulepreload">
+		<link href=3D"https://aienhanced.dev/_app/immutable/chunks/BYM5iVK2.js" r=
+el=3D"modulepreload">
+		<link href=3D"https://aienhanced.dev/_app/immutable/chunks/C3Yd11xY.js" r=
+el=3D"modulepreload">
+		<link href=3D"https://aienhanced.dev/_app/immutable/chunks/CUVoEMXp.js" r=
+el=3D"modulepreload">
+		<link href=3D"https://aienhanced.dev/_app/immutable/entry/app.Bn3g5KCi.js=
+" rel=3D"modulepreload">
+		<link href=3D"https://aienhanced.dev/_app/immutable/nodes/0.BOBpCpNw.js" =
+rel=3D"modulepreload">
+		<link href=3D"https://aienhanced.dev/_app/immutable/chunks/BfujqoXv.js" r=
+el=3D"modulepreload">
+		<link href=3D"https://aienhanced.dev/_app/immutable/chunks/C5-H1GaU.js" r=
+el=3D"modulepreload">
+		<link href=3D"https://aienhanced.dev/_app/immutable/nodes/10.BbTRsPMD.js"=
+ rel=3D"modulepreload">
+		<link href=3D"https://aienhanced.dev/_app/immutable/chunks/PxO_6gTw.js" r=
+el=3D"modulepreload">
+		<link href=3D"https://aienhanced.dev/_app/immutable/chunks/cOq3QDSy.js" r=
+el=3D"modulepreload">
+		<link href=3D"https://aienhanced.dev/_app/immutable/chunks/BKoHSadW.js" r=
+el=3D"modulepreload">
+		<link href=3D"https://aienhanced.dev/_app/immutable/chunks/DDe3qa35.js" r=
+el=3D"modulepreload">
+		<link rel=3D"canonical" href=3D"https://aienhanced.dev/using-claude-code"=
+> <link rel=3D"icon" href=3D"https://aienhanced.dev/favicon.svg" type=3D"im=
+age/svg+xml"> <link rel=3D"icon" href=3D"https://aienhanced.dev/favicon.png=
+" type=3D"image/png" sizes=3D"32x32"> <link rel=3D"apple-touch-icon" href=
+=3D"https://aienhanced.dev/apple-touch-icon.png"> <meta property=3D"og:url"=
+ content=3D"https://aienhanced.dev/using-claude-code"> <meta property=3D"og=
+:site_name" content=3D"AI Enhanced Dev"> <meta name=3D"twitter:card" conten=
+t=3D"summary_large_image"> <!--[0--><!----><!--]--><!----><!--[0--><meta na=
+me=3D"description" content=3D"How I'd get more out of Claude Code: clear pr=
+ompts, useful context, proper agent skills, the right tools and model setti=
+ngs, and a way to check the work."><!--]--> <!--[-1--><!--]--> <meta proper=
+ty=3D"og:type" content=3D"article"> <meta property=3D"og:title" content=3D"=
+How to actually get the most out of Claude Code"> <!--[0--><meta property=
+=3D"og:description" content=3D"Claude Code keeps changing. Here's the small=
+ set of habits I'd focus on to build better applications with it."><!--]-->=
+ <meta property=3D"og:image" content=3D"https://aienhanced.dev/og/using-cla=
+ude-code.png"> <meta property=3D"og:image:width" content=3D"1200"> <meta pr=
+operty=3D"og:image:height" content=3D"630"> <meta property=3D"og:image:alt"=
+ content=3D"How to actually get the most out of Claude Code, an article on =
+AI Enhanced Dev."> <meta name=3D"twitter:image" content=3D"https://aienhanc=
+ed.dev/og/using-claude-code.png"><!----><title>How to actually get the most=
+ out of Claude Code =E2=80=94 AI Enhanced Dev</title>
+		<link href=3D"https://aienhanced.dev/_app/immutable/assets/0.wurUnB7p.css=
+" rel=3D"stylesheet">
+		<link href=3D"https://aienhanced.dev/_app/immutable/assets/ProgramNote.HO=
+kI1Q69.css" rel=3D"stylesheet">
+  <link rel=3D"modulepreload" as=3D"script" crossorigin=3D"" href=3D"https:=
+//aienhanced.dev/_app/immutable/nodes/1.BP5rfjPF.js"></head>
+  <body data-sveltekit-preload-data=3D"hover">
+    <div style=3D"display: contents"><!--[--><!--[--><!--[0--><!--[--><a cl=
+ass=3D"skip" href=3D"https://aienhanced.dev/using-claude-code#main">Skip to=
+ content</a> <header class=3D"site-header container"><a class=3D"brand" hre=
+f=3D"https://aienhanced.dev/"><img class=3D"brand__avatar" src=3D"https://a=
+ienhanced.dev/avatar.jpg" width=3D"144" height=3D"144" alt=3D""> <span clas=
+s=3D"brand__name">AI Enhanced Dev</span> <span class=3D"brand__tagline">Hea=
+d first into an unknown future</span></a></header><!----> <main id=3D"main"=
+><!--[--><!--[-1--><!--[--><!----> <article class=3D"container prose readin=
+g article"><header><h1 class=3D"page-title">How to <mark>actually</mark> ge=
+t the most out of <span class=3D"wiggle">Claude Code</span></h1> <p class=
+=3D"standfirst">Better results. Fewer things to keep up with.</p></header> =
+<p>Claude Code moves quickly. There are LOTS of features =E2=80=94 and you =
+can safely ignore most of them
+    until you need them. <mark>Here's what I'd focus on.</mark></p> <p>I co=
+ver all these concepts in my course, <a href=3D"https://academind.com/cours=
+es/claude-code-the-practical-guide" target=3D"_blank" rel=3D"noreferrer">Cl=
+aude Code =E2=80=94 The Practical Guide</a>. Here's the short version.</p> =
+<aside class=3D"program-note svelte-1rdc6dr" aria-label=3D"About the progra=
+m"><h2 class=3D"svelte-1rdc6dr">Want to work through this on a real project=
+?</h2> <p>In <a href=3D"https://aienhanced.dev/">AI Enhanced Dev</a>, I sha=
+re how I build and ship with AI: the prompts, the
+    skills, and the checks.</p> <div class=3D"signup"><p class=3D"signup__t=
+itle">Get notified when enrollment opens</p> <form action=3D"https://aienha=
+nced.dev/using-claude-code?/remote=3Dr7btzp%2FsignUp%2F%22article-opening%2=
+2" method=3D"POST" class=3D"form"><label class=3D"visually-hidden" for=3D"s=
+ignup-article-opening">Email address</label> <input name=3D"email/r7btzp/si=
+gnUp" type=3D"email" value=3D"" id=3D"signup-article-opening" class=3D"form=
+__input" autocomplete=3D"email" placeholder=3D"you@example.com"> <input nam=
+e=3D"website/r7btzp/signUp" value=3D"" class=3D"visually-hidden" tabindex=
+=3D"-1" autocomplete=3D"off" aria-hidden=3D"true"> <button class=3D"btn" ty=
+pe=3D"submit">Notify me</button> <!--[-1--><!--]--> <!--[-1--><!--]--></for=
+m> <p class=3D"signup__note">No obligation to enroll or pay =E2=80=94 we'll=
+ just send you an email when spots are available.</p></div><!----></aside><=
+!----> <section aria-labelledby=3D"prompts"><h2 id=3D"prompts">1. Write pre=
+cise prompts and let Claude check its own work</h2> <p>Describe the outcome=
+ and constraints precisely. Give it clear validation tasks, too:</p> <block=
+quote><p>Add search by article title. Reuse our form styles. No external se=
+rvice. Then test it in the
+        browser: typing, clearing the field, and a search with no results, =
+also at phone width.</p></blockquote> <p>Let it implement, check, fix, and =
+repeat. Tell it how to check: run the tests, deploy and look
+      at the result, or open it in a browser. Put mandatory tasks and check=
+s in <a href=3D"https://code.claude.com/docs/en/memory" target=3D"_blank" r=
+el=3D"noreferrer"><code>CLAUDE.md</code></a>. For bigger changes, ask for a=
+ plan first. Inspect the result yourself!</p></section> <section aria-label=
+ledby=3D"context"><h2 id=3D"context">2. Give it the right context</h2> <p>D=
+on't let Claude guess or struggle with something you already know. Share wh=
+at matters:
+      relevant files, existing patterns, the exact URL to visit, or a pitfa=
+ll to avoid. Don't assume
+      it knows your project.</p></section> <section aria-labelledby=3D"skil=
+ls"><h2 id=3D"skills">3. Give it proper agent skills</h2> <p><mark>This is =
+worth spending time on.</mark> Use skills as an on-demand knowledge base an=
+d to
+      encode capabilities: how to research, implement, test, or review. Eac=
+h skill is a folder with
+      a <code>SKILL.md</code> file and any supporting files.</p> <p>Start w=
+ith a few that match your work. A few good skills beat a big collection. Re=
+ad their
+      instructions and try them on real tasks. If Claude consistently gets =
+something wrong, add or
+      improve a skill that explains that task better, including how to chec=
+k the result.</p> <p>Claude can load relevant skills automatically; use <co=
+de>/skill-name</code> to request one. <a href=3D"https://aienhanced.dev/age=
+nt-skills">My guide to agent skills</a> shows how they work and how to writ=
+e good ones.</p></section> <section aria-labelledby=3D"tools"><h2 id=3D"too=
+ls">4. Connect useful tools</h2> <p><a href=3D"https://aienhanced.dev/mcp">=
+MCP servers</a> connect Claude to other services: reading and writing email=
+s, working with Linear, or accessing
+      design files. Add one when it saves work. Check what it can read or c=
+hange.</p> <p>If a service has a well-known command-line tool, like GitHub'=
+s <code>gh</code>, I'd often let
+      Claude use it directly. It likely already knows the commands well; an=
+ MCP connection isn't
+      automatically better.</p></section> <section aria-labelledby=3D"model=
+s"><h2 id=3D"models">5. Use Opus and raise the effort when it matters</h2> =
+<p>I use Opus for everything now: planning, hard decisions and implementati=
+on. It's the default
+      on most plans, so you probably don't need to switch at all.</p> <p>Wh=
+at I do change is the effort level. Opus starts at <code>medium</code>. For=
+ planning, tricky
+      bugs or big decisions, raise it with <code>/effort high</code> or <co=
+de>/effort xhigh</code>.
+      For one hard question, add <code>ultrathink</code> to your prompt. Th=
+e <a href=3D"https://code.claude.com/docs/en/model-config" target=3D"_blank=
+" rel=3D"noreferrer">model docs</a> cover costs and the other options.</p> =
+<p><a href=3D"https://aienhanced.dev/claude-opus-5-5">My Opus 5.5 guide</a>=
+ shows which effort level pays off, and the other
+      habits that get the most out of the model.</p></section> <aside class=
+=3D"program-note svelte-1rdc6dr" aria-label=3D"About the program"><h2 class=
+=3D"svelte-1rdc6dr">Want to work through this on a real project?</h2> <p>In=
+ <a href=3D"https://aienhanced.dev/">AI Enhanced Dev</a>, I share how I bui=
+ld and ship with AI: the prompts, the
+    skills, and the checks.</p> <div class=3D"signup"><p class=3D"signup__t=
+itle">Get notified when enrollment opens</p> <form action=3D"https://aienha=
+nced.dev/using-claude-code?/remote=3Dr7btzp%2FsignUp%2F%22article-closing%2=
+2" method=3D"POST" class=3D"form"><label class=3D"visually-hidden" for=3D"s=
+ignup-article-closing">Email address</label> <input name=3D"email/r7btzp/si=
+gnUp" type=3D"email" value=3D"" id=3D"signup-article-closing" class=3D"form=
+__input" autocomplete=3D"email" placeholder=3D"you@example.com"> <input nam=
+e=3D"website/r7btzp/signUp" value=3D"" class=3D"visually-hidden" tabindex=
+=3D"-1" autocomplete=3D"off" aria-hidden=3D"true"> <button class=3D"btn" ty=
+pe=3D"submit">Notify me</button> <!--[-1--><!--]--> <!--[-1--><!--]--></for=
+m> <p class=3D"signup__note">No obligation to enroll or pay =E2=80=94 we'll=
+ just send you an email when spots are available.</p></div><!----></aside><=
+!----></article><!--]--><!--]--><!--]--><!----></main> <footer class=3D"sit=
+e-footer container label"><span>AI Enhanced Dev =E2=80=94 Academind GmbH</s=
+pan> <ul><li><a href=3D"https://aienhanced.dev/imprint">Imprint</a></li> <l=
+i><a href=3D"https://aienhanced.dev/privacy">Privacy</a></li> <li><a href=
+=3D"mailto:support@academind.com">support@academind.com</a></li></ul></foot=
+er><!----><!--]--><!--]--><!--]--><!----> <!--[-1--><div id=3D"svelte-annou=
+ncer" aria-live=3D"assertive" aria-atomic=3D"true" style=3D"position: absol=
+ute; left: 0; top: 0; clip: rect(0 0 0 0); clip-path: inset(50%); overflow:=
+ hidden; white-space: nowrap; width: 1px; height: 1px"><!----></div><!--]--=
+><!--]-->
+		=09
+		=09
+		</div>
+ =20
+
+</body></html>
+------MultipartBoundary--8jSKNfGoGKa9UZIhlCoJEROBE93orVulyTRmAu8XGy----
+Content-Type: image/jpeg
+Content-Transfer-Encoding: base64
+Content-Location: https://aienhanced.dev/avatar.jpg
+
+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
+lPk//9k=
+
+------MultipartBoundary--8jSKNfGoGKa9UZIhlCoJEROBE93orVulyTRmAu8XGy----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://aienhanced.dev/_app/immutable/assets/ProgramNote.HOkI1Q69.css
+
+@charset "utf-8";
+
+.program-note.svelte-1rdc6dr { margin-top: var(--space-7); padding: var(--s=
+pace-5); border-top: 2px solid var(--accent); background: var(--accent-soft=
+); }
+
+.program-note.svelte-1rdc6dr .signup { margin-bottom: 0px; }
+
+.program-note.svelte-1rdc6dr h2:where(.svelte-1rdc6dr) { margin-top: 0px; }
+------MultipartBoundary--8jSKNfGoGKa9UZIhlCoJEROBE93orVulyTRmAu8XGy----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://aienhanced.dev/_app/immutable/assets/0.wurUnB7p.css
+
+@charset "utf-8";
+
+@layer reset {
+  *, ::before, ::after { box-sizing: border-box; }
+  body, h1, h2, h3, h4, p, figure, dl, dd, ul, ol { margin: 0px; }
+  ul, ol { padding: 0px; list-style: none; }
+  img, svg { max-width: 100%; display: block; }
+  input, button { font: inherit; color: inherit; }
+  mark { color: inherit; background: 0px 0px; }
+}
+
+@layer tokens {
+  :root { --lightningcss-light: initial; --lightningcss-dark: ; color-schem=
+e: light; --paper: #fdfdfc; --paper-2: #f4f4f1; --line: #e4e4df; --line-2: =
+#c9c9c2; --ink: #1b1b19; --ink-2: #43433f; --muted: #767671; --accent: #335=
+87f; --accent-dark: #26425f; --accent-soft: #e8eff6; --danger: #a03a2c; --m=
+arker: #f7e4a3; --mark-teal: #0d9b9b; --mark-magenta: #d81b93; --wiggle-tea=
+l: url("data:image/svg+xml,%3Csvg xmlns=3D'http://www.w3.org/2000/svg' view=
+Box=3D'0 0 60 12'%3E%3Cpath d=3D'M0 7C3 2 8 2 11 7S17 12 21 7.5 28 2.5 33 6=
+.8 40 11.5 45 7.2 52 2 56 6C58 8 59 8.5 60 7' fill=3D'none' stroke=3D'%230d=
+9b9b' stroke-width=3D'2.4' stroke-linecap=3D'round'/%3E%3C/svg%3E"); --seri=
+f: "Newsreader", Georgia, serif; --sans: "Inter", system-ui, sans-serif; --=
+step--1: clamp(.82rem, .79rem + .15vw, .9rem); --step-0: clamp(1rem, .96rem=
+ + .2vw, 1.1rem); --step-1: clamp(1.12rem, 1.05rem + .35vw, 1.3rem); --step=
+-3: clamp(1.9rem, 1.5rem + 1.6vw, 2.4rem); --leading: 1.65; --space-1: .25r=
+em; --space-2: .5rem; --space-3: .75rem; --space-4: 1rem; --space-5: 1.5rem=
+; --space-6: 2rem; --space-7: 3rem; --space-8: 4.5rem; --measure: 38rem; --=
+gutter: clamp(1.25rem, 5vw, 2rem); }
+}
+
+@layer base {
+  body { background: var(--paper); color: var(--ink); font-family: var(--se=
+rif); font-size: var(--step-0); line-height: var(--leading); -webkit-font-s=
+moothing: antialiased; }
+  h1, h2, h3, h4 { letter-spacing: -0.015em; text-wrap: balance; font-weigh=
+t: 600; line-height: 1.2; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  @media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+  :target { scroll-margin-top: var(--space-6); }
+}
+
+@layer prose {
+  .prose { padding-block: var(--space-7) var(--space-8); }
+  .prose :where(p, ul, ol, dl) { margin-top: var(--space-4); text-wrap: pre=
+tty; }
+  .prose :where(h1) { font-size: var(--step-3); }
+  .prose :where(h2) { margin-top: var(--space-6); font-size: var(--step-1);=
+ }
+  .prose :where(ul, ol) { list-style: revert; padding-left: 1.25rem; }
+  .prose :where(li) { margin-top: var(--space-2); }
+  .prose :where(dt) { margin-top: var(--space-3); font-family: var(--sans);=
+ font-size: var(--step--1); color: var(--muted); }
+  .prose :where(h3) { margin-top: var(--space-5); font-size: var(--step-0);=
+ }
+  .prose :where(a) { color: var(--accent); text-underline-offset: 0.15em; }
+  .prose :where(blockquote) { margin: var(--space-5) 0 0; padding-left: var=
+(--space-4); border-left: 2px solid var(--accent); color: var(--ink-2); fon=
+t-style: italic; }
+  .prose :where(code) { background: var(--paper-2); border: 1px solid var(-=
+-line); white-space: nowrap; border-radius: 3px; padding: 0.1em 0.3em; font=
+-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85em;=
+ }
+  .prose :where(strong) { font-weight: 600; }
+}
+
+@layer layout {
+  .container { width: min(100% - 2 * var(--gutter), var(--measure)); margin=
+-inline: auto; }
+}
+
+@layer components {
+  .reading { font-size: 1.2rem; }
+  .page-title { font-family: var(--serif); letter-spacing: -0.02em; margin-=
+top: 1.35rem; font-size: clamp(2.1rem, 5vw, 3rem); font-weight: 600; line-h=
+eight: 1.12; }
+  .article { padding-top: 0px; }
+  .article section h2 { margin-top: var(--space-7); font-size: 1.7rem; }
+  .article section h3 { margin-top: var(--space-6); font-size: 1.3rem; }
+  .steps { counter-reset: step 0; margin-top: var(--space-5); padding: 0px;=
+ list-style: none; }
+  .steps > li { counter-increment: step 1; padding: 0 0 var(--space-4) 2.75=
+rem; margin: 0px; position: relative; }
+  .steps > li::before { content: counter(step); border: 2px solid var(--mar=
+k-teal); background: var(--paper); width: 1.9rem; height: 1.9rem; font-fami=
+ly: var(--sans); text-align: center; color: var(--mark-teal); border-radius=
+: 50%; font-size: 0.85rem; font-weight: 600; line-height: calc(-4px + 1.9re=
+m); position: absolute; top: 0.15em; left: 0px; }
+  .steps > li:not(:last-child)::after { content: ""; background: var(--line=
+-2); width: 2px; position: absolute; top: calc(0.15em + 2rem); bottom: 0.1r=
+em; left: calc(-1px + 0.95rem); }
+  .terms { margin-top: var(--space-5); border-bottom: 1px solid var(--line)=
+; grid-template-columns: minmax(7rem, max-content) 1fr; display: grid; }
+  .terms > dt, .terms > dd { padding-block: var(--space-3); border-top: 1px=
+ solid var(--line); margin: 0px; }
+  .terms > dt { padding-right: var(--space-5); font-family: var(--serif); f=
+ont-size: inherit; color: var(--ink); font-weight: 600; }
+  @media (width < 34rem) {
+  .terms { grid-template-columns: 1fr; }
+  .terms > dd { border-top: 0px; padding-top: 0px; }
+}
+  .wiggle { background-image: var(--wiggle-teal); -webkit-box-decoration-br=
+eak: clone; box-decoration-break: clone; background-position: 0px 100%; bac=
+kground-repeat: repeat-x; background-size: 2.7em 0.54em; padding-bottom: 0.=
+3em; }
+  .standfirst { color: var(--ink-2); margin-top: 1.25rem; font-size: 1.25re=
+m; font-style: italic; }
+  .contents { border-block: 1px solid var(--accent); padding-block: 0.9rem;=
+ }
+  .contents ul { flex-wrap: wrap; gap: 0.4rem 1.6rem; margin: 0px; padding:=
+ 0px; list-style: none; display: flex; }
+  .contents li { margin: 0px; }
+  .contents__link { color: var(--muted); text-decoration: none; }
+  .contents__link:hover { color: var(--accent); text-underline-offset: 0.3e=
+m; text-decoration: underline; }
+  .reading mark { background-image: linear-gradient(100deg, transparent 0%,=
+ var(--marker) 6%, var(--marker) 94%, transparent 100%); -webkit-box-decora=
+tion-break: clone; box-decoration-break: clone; background-position: 0px -0=
+.1em; background-repeat: no-repeat; background-size: 100% 1.06em; margin-in=
+line: -0.22em; padding-inline: 0.22em; }
+  .label { font-family: var(--sans); letter-spacing: 0.14em; text-transform=
+: uppercase; color: var(--muted); font-size: 0.72rem; font-weight: 600; }
+  .site-header { padding-block: var(--space-6) 0; }
+  .brand { grid-template-columns: auto minmax(0px, 1fr); align-items: cente=
+r; column-gap: 0.85rem; text-decoration: none; display: inline-grid; }
+  .brand__avatar { border-radius: 50%; grid-row: 1 / span 2; width: 3rem; h=
+eight: 3rem; }
+  .brand__name { font-family: var(--sans); letter-spacing: -0.01em; font-si=
+ze: 1.15rem; font-weight: 700; line-height: 1.25; }
+  .brand__tagline { font-family: var(--sans); color: var(--muted); font-siz=
+e: 0.82rem; line-height: 1.3; }
+  .skip { left: var(--space-2); top: var(--space-2); z-index: 1; padding: v=
+ar(--space-2) var(--space-3); background: var(--paper); border: 1px solid v=
+ar(--accent); font-family: var(--sans); font-size: var(--step--1); border-r=
+adius: 4px; position: absolute; transform: translateY(-200%); }
+  .skip:focus { transform: none; }
+  .site-footer { justify-content: space-between; gap: var(--space-2) var(--=
+space-5); margin-top: var(--space-7); padding-block: var(--space-5) var(--s=
+pace-8); border-top: 1px solid var(--line); flex-wrap: wrap; display: flex;=
+ }
+  .site-footer ul { gap: var(--space-5); flex-wrap: wrap; display: flex; }
+  .site-footer a { color: inherit; }
+  .signup { margin-block: var(--space-6); padding: var(--space-5); border: =
+1px solid var(--line-2); background: var(--paper-2); container-type: inline=
+-size; }
+  .signup__title { font-family: var(--serif); letter-spacing: -0.015em; mar=
+gin: 0px; font-size: 1.35rem; font-weight: 600; }
+  .signup__note { color: var(--muted); margin-top: 0.8rem; font-size: 0.95r=
+em; line-height: 1.5; }
+  .form { gap: 0.6rem; margin-top: 1rem; display: grid; }
+  @container (width >=3D 24rem) {
+  .form { grid-template-columns: minmax(0px, 1fr) auto; }
+}
+  .form__input { width: 100%; font-family: var(--sans); color: var(--ink); =
+background: var(--paper); border: 1px solid var(--line-2); border-radius: 4=
+px; padding: 0.75rem 0.9rem; font-size: 0.98rem; }
+  .form__input::placeholder { color: rgb(163, 163, 157); }
+  .form__input:focus { border-color: var(--accent); outline: none; }
+  .form__input[aria-invalid=3D"true"] { border-color: var(--danger); }
+  .btn { font-family: var(--sans); color: rgb(255, 255, 255); background: v=
+ar(--accent); border: 1px solid var(--accent); cursor: pointer; white-space=
+: nowrap; border-radius: 4px; justify-content: center; align-items: center;=
+ padding: 0.75rem 1.4rem; font-size: 0.92rem; font-weight: 600; text-decora=
+tion: none; transition: background 0.15s; display: inline-flex; }
+  .btn:hover { background: var(--accent-dark); border-color: var(--accent-d=
+ark); }
+  .btn:disabled { cursor: progress; opacity: 0.6; }
+  .issues { font-family: var(--sans); color: var(--danger); grid-column: 1 =
+/ -1; font-size: 0.86rem; }
+  .status { border: 1px solid var(--accent); background: var(--accent-soft)=
+; font-family: var(--sans); color: var(--accent-dark); border-radius: 4px; =
+grid-column: 1 / -1; padding: 0.65rem 0.9rem; font-size: 0.9rem; }
+  .visually-hidden { clip-path: inset(50%); white-space: nowrap; border: 0p=
+x; width: 1px; height: 1px; margin: -1px; padding: 0px; position: absolute;=
+ overflow: hidden; }
+}
+
+@layer page;
+
+@font-face { font-family: Newsreader; src: url("./Newsreader-Variable.Be9dr=
+dDo.woff2") format("woff2"); font-weight: 400 600; font-style: normal; font=
+-display: swap; }
+
+@font-face { font-family: Newsreader; src: url("./Newsreader-Italic.CzgG7-L=
+L.woff2") format("woff2"); font-weight: 400; font-style: italic; font-displ=
+ay: swap; }
+
+@font-face { font-family: Inter; src: url("./Inter-Variable.BC4L4ZtO.woff2"=
+) format("woff2"); font-weight: 400 700; font-style: normal; font-display: =
+swap; }
+------MultipartBoundary--8jSKNfGoGKa9UZIhlCoJEROBE93orVulyTRmAu8XGy------
