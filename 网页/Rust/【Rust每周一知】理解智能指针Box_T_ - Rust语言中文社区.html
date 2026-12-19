@@ -1,0 +1,823 @@
+﻿<!DOCTYPE html><html coupert-item="9AF8D9A4E502F3784AD24272D81F0381"><head>
+<link rel="icon" data-savepage-href="https://rustcc.cn/favicon.ico" href="data:image/x-icon;base64,AAABAAEAICAAAAEACACoCAAAFgAAACgAAAAgAAAAQAAAAAEACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAfHyMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAAEBAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEAAQEAAQAAAQAAAQABAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAABAQEBAQEBAQEBAQEBAQABAAAAAAABAQEBAQAAAAAAAAABAAEBAQEBAQEBAQEBAAAAAQAAAQEBAQEBAQEBAAEAAAABAQEBAQEBAQEBAAEAAAABAAEBAQEBAQEBAQEAAQAAAAABAQEBAQEBAQEAAAAAAQAAAQEBAQEBAQEBAQAAAAAAAAABAQEBAQEBAQAAAAABAQEBAQEBAQEBAQEBAQEBAQAAAAEBAQEBAQEAAAAAAAAAAAAAAAAAAQEBAAAAAAAAAAAAAAABAQEBAQAAAAAAAAAAAAAAAAABAQAAAAAAAAAAAAAAAQEBAQEBAAAAAAAAAAAAAAAAAAEBAAAAAAAAAAAAAAAAAQEBAQAAAAABAQEAAAAAAAEBAQEAAAAAAAEBAAAAAAAAAQEBAQAAAAEBAQAAAAAAAQEBAAAAAAAAAQEBAAAAAQEBAQEAAAABAQEBAAAAAAAAAAAAAAAAAAEBAQEBAAAAAAEBAQAAAAEBAQEAAAAAAAAAAAAAAAABAQEBAQEAAAABAQEBAQAAAAABAQAAAAAAAAAAAAAAAAAAAQEBAAAAAAEBAQEAAAABAAABAAAAAAABAQEBAQAAAAABAAABAAAAAQEBAQEAAAEAAQEAAAAAAAEBAQEAAAAAAAABAAEAAAEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAQEAAAAAAQEBAQEAAAAAAAAAAAAAAAAAAAAAAAAAAAABAQAAAAAAAQEBAQEBAAAAAAAAAAAAAAAAAAAAAAAAAQEBAAAAAQEBAQEBAQEAAAAAAAEBAQEBAQEBAQEBAQEBAQAAAAABAQEBAQEBAQEBAAAAAAEBAQEBAQEBAQEBAQEAAAABAQEBAQEBAQEBAQEAAAAAAAEBAQEAAAEBAQEAAAAAAAABAQEBAQEBAQEBAQEBAAAAAAAAAAABAAEAAAAAAAEBAQEBAQEBAQEBAQEBAQEAAAAAAAAAAQEAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAAAAAAAAAAAAAAAAAQEBAQEBAQEBAQEBAQEBAQEBAQEAAQEAAQAAAQAAAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAf//////+3///9pL///AA///AAD//QfAX/xP+j/0X/of8J/4D/D//4/gAOAD4ADAB+AAwAPDg8GB44OBx8eAA+HHgAfj4YABw8SD4SPlg8Cn4AABh8AAAYPwAAOP8H//D/w//j/8Hngf/wCg//8BgH//wAP//9pP////////////">
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+
+    <title>
+【Rust每周一知】理解智能指针Box&lt;T&gt; - Rust语言中文社区
+</title>
+    <!--    <script src="https://cdn.bootcss.com/jquery/3.2.1/jquery.min.js"></script>-->
+    <style data-savepage-href="/css/base.css" type="text/css">body {
+	color: #222;
+	max-width: 900px;
+	margin: auto;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+h1 {
+	font-size: 30px;
+}
+
+h2 {
+	font-size: 26px;
+}
+
+h3 {
+	font-size: 20.5px;
+}
+
+h4 {
+	font-size: 19.2px;
+}
+
+h5 {
+	font-size: 18px;
+}
+
+h6 {
+	font-size: 16px;
+}
+
+hr {
+	border: 0;
+	border-top: 1px solid #ccc;
+}
+
+table th {
+	border-bottom: 1px solid #999;
+}
+
+
+/* p, ul { */
+/*	margin: 0; */
+/*	padding: 0; */
+/* } */
+
+ul li {
+	line-height: 24px;
+	list-style-type: none;
+	text-overflow: ellipsis;
+	overflow: hidden;
+	white-space: nowrap;
+	margin-top: 6px;
+}
+
+ol li {
+	line-height: 24px;
+	margin-top: 6px;
+}
+
+a {
+	text-decoration: none;
+	color: #222;
+}
+
+pre, code {
+	background: #fbf1c7;
+	padding: 0;
+	font-family: "Source Code Pro","Fira Code",Menlo,Monaco,Consolas,"DejaVu Sans Mono",Inconsolata,"Courier New",monospace;
+}
+
+small {
+	font-size: 13px;
+}
+
+blockquote {
+	margin: 8px 0 8px 12px;
+	padding: 0 8px;
+	border-left: 2px solid #aaa;
+	color: #666;
+}
+
+.right {
+	float: right;
+}
+
+.left {
+	float: left
+}
+
+.hide {
+	display: none;
+}
+
+.header {
+	height: 40px;
+	line-height: 40px;
+	border-bottom: gray 1px solid;
+	padding: 0 10px;
+}
+
+.header .logo img {
+	width: 40px;
+}
+
+.header .logo a {
+    display: block;
+}
+
+
+
+.signpart {
+	font-size: 14px;
+}
+
+.footer {
+	border-top: gray 1px solid;
+	line-height: 30px;
+	font-size: 14px;
+	text-align: center;
+}
+
+.body-content {
+	padding: 10px;
+	font-size: 14px;
+}
+
+.content-area {
+	padding: 15px;
+}
+
+.strongit {
+	font-size: 15px;
+}
+
+.icon {
+	display: inline-block;
+}
+
+.delete {
+	color: red;
+}
+
+.reply {
+	color: blue;
+}
+
+.edit {
+	color: green;
+}
+
+.return {
+	font-size: 14px;
+	color: #228;
+}
+
+.detail-body {
+	/*font-size: 16px;*/
+	font-size: 1rem;
+	padding: 20px 0px;
+}
+
+div.detail-body-wx {
+	font-size: 15px;
+	padding: 20px 0px;
+}
+
+.detail-body p, .comments p {
+	line-height: 24px;
+	/* padding: 7px 0; */
+}
+
+
+.detail-body img {
+	max-width: 100%;
+}
+
+/*
+.detail-body h1,
+.detail-body h2,
+.detail-body h3,
+.detail-body h4,
+.detail-body h5 {
+	background: #efefef;
+	padding: 10px;
+	border-radius: 4px;
+}
+*/
+
+/* .detail-body ul { */
+/*	margin: 15px 0 15px 30px; */
+/* } */
+
+.detail-body ul li {
+	list-style-type: disc;
+	overflow: inherit;
+	white-space: inherit;
+}
+
+.detail-body a:link, .comment-content a:link {
+	color: blue;
+}
+
+.detail-body a:visited, .comment-content a:visited  {
+	color: purple;
+}
+
+.section-body ul li {
+	line-height: 30px;
+}
+
+
+.vice-title {
+	font-size: 14px;
+	line-height: 20px;
+}
+
+.action_area {
+	padding: 10px 0 10px 0;
+}
+
+.new-article, .new-comment {
+	display: inline-block;
+	margin-right: 10px;
+	border: 1px solid #666;
+	padding: 2px 4px;
+}
+
+.new-comment {
+	margin-top: 20px;
+}
+
+.container {
+	margin-top: 10px;
+	margin-bottom: 24px;
+}
+
+.article-list {
+	/*font-size: 16px;*/
+	font-size: 1rem;
+}
+
+.article-list ul {
+    padding-left: 0;
+}
+
+.article-list li a.title:link {
+	color: blue;
+}
+.article-list li a.title:visited {
+	color: purple;
+}
+
+
+.article-list li .title {
+    display: inline-block;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+
+.article-list li .right {
+	font-size: 14px;
+	color: #666;
+}
+
+.head span {
+	display: inline-block;
+	border-bottom: 1px solid #666;
+	font-size: 15px;
+	line-height: 20px;
+	color: #666;
+}
+
+.category-list-section {
+/*	padding-top: 25px;*/
+}
+
+.category-list-section ul li {
+	float: left;
+	padding-right: 8px;
+}
+
+.article-list li span .title {
+	display: inline-block;
+}
+
+.article-list li .show-count {
+	font-size: 14px;
+	color: #666;
+}
+
+.article-list li .info {
+	font-size: 14px;
+	color: #666;
+}
+
+.detail-head {
+	margin-bottom: 24px;
+}
+
+.body-content form {
+	line-height: 40px;
+}
+
+/* .body-content form select {
+    height: 20px;
+} */
+
+.body-content form input[type=text] {
+	min-width: 240px;
+    height: 26px;
+    font-size: 16px;
+	width: 60%;
+	padding-left: 4px;
+}
+
+.body-content form textarea {
+	width: 90%;
+    min-width: 280px;
+    min-height: 400px;
+	font-size: 15px;
+	padding-left: 4px;
+}
+
+.article_detail_head {
+	margin-top: 10px;
+}
+
+.article_detail_head .title {
+	margin-top: 15px;
+}
+
+
+.comments {
+	border-top: 2px solid #eee;
+}
+
+.comments .item {
+	line-height: 24px;
+	padding: 5px 0;
+}
+
+.comments .item .comment-title {
+	font-size: 14px;
+	padding: 4px 10px;
+	border: 1px solid #eee;
+	background-color: #f8f8f8;
+}
+
+.comments .item .comment-content {
+	font-size: 16px;
+	padding: 4px 10px;
+}
+
+.comments .item .comment-content pre {
+	font-size: 14px;
+	line-height: 16px;
+	margin: 8px 0 0 0;
+	padding: 8px;
+	overflow: hidden;
+}
+
+.new-reply {
+	line-height: 32px;
+	padding-bottom: 10px;
+}
+
+.new-reply .article-title {
+	font-weight: bold;
+}
+
+.current_page {
+	text-decoration-line: underline;
+}
+
+.search_results .caption {
+	line-height: 40px;
+	font-size: 16px;
+}
+
+.search_results .item {
+	line-height: 32px;
+	font-size: 16px;
+	padding-left: 20px;
+}
+
+.search_form .input {
+	line-height: 40px;
+}
+
+.search_form .submit {
+	height: 32px;
+}
+
+.search_results a:link {
+	color: blue;
+}
+
+.search_results a:visited {
+	color: purple;
+}
+
+.search_results .timestamp {
+	font-size: 14px;
+}
+
+
+a.linked:link {
+	color: blue;
+}
+
+a.linked:visited {
+	color: purple;
+}
+
+iframe {
+	width: 100%;
+	height: 630px;
+	border: 1px solid gray;
+}
+</style>
+
+<style id="savepage-cssvariables">
+  :root {
+  }
+</style>
+<script id="savepage-shadowloader" type="text/javascript">
+  "use strict";
+  window.addEventListener("DOMContentLoaded",
+  function(event) {
+    savepage_ShadowLoader(5);
+  },false);
+  function savepage_ShadowLoader(c){createShadowDOMs(0,document.documentElement);function createShadowDOMs(a,b){var i;if(b.localName=="iframe"||b.localName=="frame"){if(a<c){try{if(b.contentDocument.documentElement!=null){createShadowDOMs(a+1,b.contentDocument.documentElement)}}catch(e){}}}else{if(b.children.length>=1&&b.children[0].localName=="template"&&b.children[0].hasAttribute("data-savepage-shadowroot")){b.attachShadow({mode:"open"}).appendChild(b.children[0].content);b.removeChild(b.children[0]);for(i=0;i<b.shadowRoot.children.length;i++)if(b.shadowRoot.children[i]!=null)createShadowDOMs(a,b.shadowRoot.children[i])}for(i=0;i<b.children.length;i++)if(b.children[i]!=null)createShadowDOMs(a,b.children[i])}}}
+</script>
+<meta name="savepage-url" content="https://rustcc.cn/article?id=76e5f3fb-20b9-48c9-8fc6-a0aad40ced8c">
+<meta name="savepage-title" content="【Rust每周一知】理解智能指针Box<T> - Rust语言中文社区">
+<meta name="savepage-pubdate" content="Unknown">
+<meta name="savepage-from" content="https://rustcc.cn/article?id=76e5f3fb-20b9-48c9-8fc6-a0aad40ced8c">
+<meta name="savepage-date" content="Fri Nov 22 2024 15:01:24 GMT+0100 (Central European Standard Time)">
+<meta name="savepage-state" content="Standard Items; Retain cross-origin frames; Merge CSS images; Remove unsaved URLs; Load lazy images in existing content; Max frame depth = 5; Max resource size = 50MB; Max resource time = 10s;">
+<meta name="savepage-version" content="33.9">
+<meta name="savepage-comments" content="">
+  </head>
+<body>
+<div id="header">
+    <div class="header">
+    <div class="logo left">
+        <a data-savepage-href="/" href="https://rustcc.cn/">
+		<img class="left" data-savepage-currentsrc="https://rustcc.cn/img/rust-logo.svg" data-savepage-src="/img/rust-logo.svg" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHg9IjBweCIgeT0iMHB4IiB3aWR0aD0iMTQ0cHgiIGhlaWdodD0iMTQ0cHgiIHZpZXdib3g9IjAgMCAxNDQgMTQ0Ij48cGF0aCBkPSJNNjcuNzQzIDMxLjAzNWEzLjEwOCAzLjEwOCAwIDAgMSA2LjIxNiAwYTMuMTA4IDMuMTA4IDAgMCAxIC02LjIxNiAwTTMwLjY2NiA1OS4xNzVhMy4xMDggMy4xMDggMCAwIDEgNi4yMTYgMGEzLjEwOCAzLjEwOCAwIDAgMSAtNi4yMTYgMG03NC4xNTMuMTQ1YTMuMTA4IDMuMTA4IDAgMCAxIDYuMjE2IDBhMy4xMDggMy4xMDggMCAwIDEgLTYuMjE2IDBNMzkuNjYzIDYzLjU3OGMxLjQzLS42MzUgMi4wNzYtMi4zMTEgMS40NDEtMy43NDRsLTEuMzc5LTMuMTE4aDUuNDIzVjgxLjE2SDM0LjIwN2EzOC4yNjUgMzguMjY1IDAgMCAxIC0xLjIzOS0xNC42MDd6bTIyLjY4NSAwLjYwMXYtNy4yMDVoMTIuOTE0Yy42NjcgMCA0LjcxLjc3MSA0LjcxIDMuNzk0YzAgMi41MS0zLjEwMSAzLjQxLTUuNjUxIDMuNDF6TTQ0LjcxNyAxMDIuOTcyYTMuMTA4IDMuMTA4IDAgMCAxIDYuMjE2IDBhMy4xMDggMy4xMDggMCAwIDEgLTYuMjE2IDBtNDYuMDUxLjE0NWEzLjEwOCAzLjEwOCAwIDAgMSA2LjIxNiAwYTMuMTA4IDMuMTA4IDAgMCAxIC02LjIxNiAwbS45NjEtNy4wNDhjLTEuNTMxLS4zMjgtMy4wMzcuNjQ2LTMuMzY1IDIuMThsLTEuNTYgNy4yOGEzOC4yNjUgMzguMjY1IDAgMCAxIC0zMS45MTEtLjE1M2wtMS41NTktNy4yOGMtLjMyOC0xLjUzMi0xLjgzNC0yLjUwOC0zLjM2NC0yLjE3OWwtNi40MjcgMS4zOGEzOC4yNjUgMzguMjY1IDAgMCAxIC0zLjMyMyAtMy45MTdoMzEuMjcyYy4zNTQgMCAuNTktLjA2NC41OS0uMzg2VjgxLjkzMmMwLS4zMjItLjIzNi0uMzg2LS41OS0uMzg2aC05LjE0NnYtNy4wMTJoOS44OTJjLjkwMyAwIDQuODI4LjI1OCA2LjA4MyA1LjI3NS4zOTMgMS41NDMgMS4yNTYgNi41NjIgMS44NDYgOC4xNjkuNTg4IDEuODAyIDIuOTgyIDUuNDAyIDUuNTMzIDUuNDAyaDE2LjE0NmEzOC4yNjUgMzguMjY1IDAgMCAxIC0zLjU0NCA0LjEwMnptMTcuMzY1LTI5LjIwN2EzOC4yNjUgMzguMjY1IDAgMCAxIC4wODEgNi42NDMgaC0zLjkyNmMtLjM5MyAwLS41NTEuMjU4LS41NTEuNjQzdjEuODAzYzAgNC4yNDQtMi4zOTMgNS4xNjctNC40OSA1LjQwMi0xLjk5NyAuMjI1LTQuMjExLS44MzYtNC40ODQtMi4wNTgtMS4xNzgtNi42MjYtMy4xNDEtOC4wNDEtNi4yNDEtMTAuNDg2IDMuODQ3LTIuNDQzLDcuODUtNi4wNDcgNy44NS0xMC44NzEgMC01LjIwOS0zLjU3MS04LjQ5LTYuMDA1LTEwLjA5OS0zLjQxNS0yLjI1MS03LjE5Ni0yLjcwMi04LjIxNi0yLjcwMkg0Mi41MDlhMzguMjY1IDM4LjI2NSAwIDAgMSAyMS40MDgtMTIuMDgybDQuNzg2IDUuMDIxYzEuMDgyIDEuMTMzIDIuODc0IDEuMTc1IDQuMDA2LjA5Mmw1LjM1NS01LjEyMmEzOC4yNjUgMzguMjY1IDAgMCAxIDI2LjE5NiAxOC42NTdsLTMuNjY2IDguMjhjLS42MzMgMS40MzMuMDEzIDMuMTA5IDEuNDQyIDMuNzQ0em05LjE0My4xMzQtLjEyNS0xLjI4IDMuNzc2LTMuNTIyYy43NjgtLjcxNi40ODEtMi4xNTctLjUwMS0yLjUyM2wtNC44MjctMS44MDUtLjM3OC0xLjI0NiAzLjAxMS00LjE4MmMuNjE0LS44NS4wNS0yLjIwNy0uOTg0LTIuMzc3bC01LjA5LS44MjgtLjYxMi0xLjE0MyAyLjEzOS00LjY5NWMuNDM4LS45NTYtLjM3Ni0yLjE3OS0xLjQyOC0yLjEzOWwtNS4xNjYuMTgtLjgxNi0uOTkgMS4xODctNS4wMzJjLjI0LTEuMDIyLS43OTctMi4wNi0xLjgxOS0xLjgybC01LjAzMSAxLjE4Ni0uOTkyLS44MTYuMTgxLTUuMTY2Yy4wNC0xLjA0Ni0xLjE4NC0xLjg2My0yLjEzOC0xLjQyOWwtNC42OTQgMi4xNC0xLjE0My0uNjEzLS44My01LjA5MWMtLjE2OC0xLjAzMi0xLjUyNi0xLjU5Ni0yLjM3Ni0uOTg0bC00LjE4NSAzLjAxMS0xLjI0NC0uMzc3LTEuODA1LTQuODI4Yy0uMzY2LS45ODQtMS44MDgtMS4yNjctMi41MjItLjUwM2wtMy41MjIgMy43NzktMS4yOC0uMTI1LTIuNzItNC4zOTVjLS41NS0uODktMi4wMjMtLjg5LTIuNTcxIDBsLTIuNzIgNC4zOTUtMS4yODEuMTI1LTMuNTIzLTMuNzc5Yy0uNzE0LS43NjQtMi4xNTYtLjQ4MS0yLjUyMi41MDNsLTEuODA1IDQuODI4LTEuMjQ1LjM3Ny00LjE4NC0zLjAxMWMtLjg1LS42MTQtMi4yMDktLjA0OC0yLjM3Ny45ODRsLS44MyA1LjA5MS0xLjE0My42MTMtNC42OTQtMi4xNGMtLjk1NC0uNDM2LTIuMTc4LjM4My0yLjEzOCAxLjQyOWwuMTggNS4xNjYtLjk5Mi44MTYtNS4wMzEtMS4xODZjLTEuMDIyLS4yMzgtMi4wNi43OTgtMS44MiAxLjgybDEuMTg1IDUuMDMyLS44MTQuOTktNS4xNjYtLjE4Yy0xLjA0Mi0uMDMtMS44NjMgMS4xODMtMS40MjkgMi4xMzlsMi4xNCA0LjY5NS0uNjEzIDEuMTQzLTUuMDkuODI4Yy0xLjAzNC4xNjgtMS41OTQgMS41MjctLjk4NCAyLjM3N2wzLjAxMSA0LjE4Mi0uMzc4IDEuMjQ2LTQuODI4IDEuODA1Yy0uOTguMzY2LTEuMjY3IDEuODA3LS41MDEgMi41MjNsMy43NzcgMy41MjItLjEyNSAxLjI4LTQuMzk0IDIuNzJjLS44OS41NS0uODkgMi4wMjMgMCAyLjU3MWw0LjM5NCAyLjcyLjEyNSAxLjI4LTMuNzc3IDMuNTIzYy0uNzY2LjcxNC0uNDc5IDIuMTU0LjUwMSAyLjUyMmw0LjgyOCAxLjgwNS4zNzggMS4yNDYtMy4wMTEgNC4xODNjLS42MTIuODUyLS4wNDkgMi4yMS45ODUgMi4zNzZsNS4wODkuODI4LjYxMyAxLjE0NS0yLjE0IDQuNjkzYy0uNDM2Ljk1NC4zODcgMi4xODEgMS40MjkgMi4xMzlsNS4xNjQtLjE4MS44MTYuOTkyLTEuMTg1IDUuMDMzYy0uMjQgMS4wMi43OTggMi4wNTYgMS44MiAxLjgxNmw1LjAzMS0xLjE4NS45OTIuODE0LS4xOCA1LjE2N2MtLjA0IDEuMDQ2IDEuMTg0IDEuODY0IDIuMTM4IDEuNDI4bDQuNjk0LTIuMTM5IDEuMTQzLjYxMy44MyA1LjA4OGMuMTY4IDEuMDM2IDEuNTI3IDEuNTk2IDIuMzc3Ljk4Nmw0LjE4Mi0zLjAxMyAxLjI0Ni4zNzkgMS44MDUgNC44MjZjLjM2Ni45OCAxLjgwOCAxLjI2OSAyLjUyMi41MDFsMy41MjMtMy43NzcgMS4yODEuMTI4IDIuNzIgNC4zOTRjLjU0OC44ODYgMi4wMjEuODg4IDIuNTcxIDBsMi43Mi00LjM5NCAxLjI4LS4xMjggMy41MjIgMy43NzdjLjcxNC43NjggMi4xNTYuNDc5IDIuNTIyLS41MDFsMS44MDUtNC44MjYgMS4yNDYtLjM3OSA0LjE4MyAzLjAxM2MuODUuNjEgMi4yMDguMDQ4IDIuMzc2LS45ODZsLjgzLTUuMDg4IDEuMTQzLS42MTMgNC42OTQgMi4xMzljLjk1NC40MzYgMi4xNzYtLjM4IDIuMTM4LTEuNDI4bC0uMTgtNS4xNjcuOTkxLS44MTQgNS4wMzEgMS4xODVjMS4wMjIuMjQgMi4wNTktLjc5NiAxLjgxOS0xLjgxNmwtMS4xODUtNS4wMzMuODE0LS45OTIgNS4xNjYuMTgxYzEuMDQyLjA0MiAxLjg2Ni0xLjE4NSAxLjQyOC0yLjEzOWwtMi4xMzktNC42OTMuNjEyLTEuMTQ1IDUuMDktLjgyOGMxLjAzNi0uMTY2IDEuNTk4LTEuNTI0Ljk4NC0yLjM3NmwtMy4wMTEtNC4xODMuMzc4LTEuMjQ2IDQuODI3LTEuODA1Yy45ODItLjM2OCAxLjI2OS0xLjgwOC41MDEtMi41MjJsLTMuNzc2LTMuNTIzLjEyNS0xLjI4IDQuMzk0LTIuNzJjLjg5LS41NDguODkxLTIuMDIxLjAwMS0yLjU3MXoiLz48L3N2Zz4=">
+		<div class="logo-title left">Rust语言中文社区</div>
+		<div style="clear:both;"></div>
+        </a>
+        <div style="clear:both;"></div>
+    </div>
+
+    <div class="signpart right">
+        <a data-savepage-href="/search" href="https://rustcc.cn/search">Search</a>  
+        <a data-savepage-href="/rss" href="https://rustcc.cn/rss">RSS</a>  
+        <a data-savepage-href="/account" href="https://rustcc.cn/account">帐户</a>
+	</div>
+	<div style="clear:both;"></div>
+</div>
+
+</div>
+<div id="content">
+    
+<!--<link rel="stylesheet" href="//cdn.jsdelivr.net/gh/highlightjs/cdn-release@9.12.0/build/styles/default.min.css">-->
+<style data-savepage-href="/css/gruvbox-light.css">/*
+
+Gruvbox style (light) (c) Pavel Pertsev (original style at https://github.com/morhetz/gruvbox)
+
+*/
+
+.hljs {
+    display: block;
+    overflow-x: auto;
+    padding: 0.5em;
+    background: #fbf1c7;
+}
+
+.hljs,
+.hljs-subst {
+    color: #3c3836;
+}
+
+/* Gruvbox Red */
+.hljs-deletion,
+.hljs-formula,
+.hljs-keyword,
+.hljs-link,
+.hljs-selector-tag {
+    color: #9d0006;
+}
+
+/* Gruvbox Blue */
+.hljs-built_in,
+.hljs-emphasis,
+.hljs-name,
+.hljs-quote,
+.hljs-strong,
+.hljs-title,
+.hljs-variable {
+    color: #076678;
+}
+
+/* Gruvbox Yellow */
+.hljs-attr,
+.hljs-params,
+.hljs-template-tag,
+.hljs-type {
+    color: #b57614;
+}
+
+/* Gruvbox Purple */
+.hljs-builtin-name,
+.hljs-doctag,
+.hljs-literal,
+.hljs-number {
+    color: #8f3f71;
+}
+
+/* Gruvbox Orange */
+.hljs-code,
+.hljs-meta,
+.hljs-regexp,
+.hljs-selector-id,
+.hljs-template-variable {
+    color: #af3a03;
+}
+
+/* Gruvbox Green */
+.hljs-addition,
+.hljs-meta-string,
+.hljs-section,
+.hljs-selector-attr,
+.hljs-selector-class,
+.hljs-string,
+.hljs-symbol {
+    color: #79740e;
+}
+
+/* Gruvbox Aqua */
+.hljs-attribute,
+.hljs-bullet,
+.hljs-class,
+.hljs-function,
+.hljs-function .hljs-keyword,
+.hljs-meta-keyword,
+.hljs-selector-pseudo,
+.hljs-tag {
+    color: #427b58;
+}
+
+/* Gruvbox Gray */
+.hljs-comment {
+    color: #928374;
+}
+
+/* Gruvbox Purple */
+.hljs-link_label,
+.hljs-literal,
+.hljs-number {
+    color: #8f3f71;
+}
+
+.hljs-comment,
+.hljs-emphasis {
+    font-style: italic;
+}
+
+.hljs-section,
+.hljs-strong,
+.hljs-tag {
+    font-weight: bold;
+}
+
+.news-label {
+    margin: .75rem 1.2rem 0 0;
+    padding: .3rem .4rem;
+    display: inline-block;
+    font-size: .7rem;
+    color: #333;
+    border-radius: .2rem;
+    border: 1px solid #000000; 
+}
+</style>
+<script data-savepage-type="" type="text/plain" data-savepage-src="https://hm.baidu.com/hm.js?1fd834970f3ad2bab2cb57d4aa2b2e5a"></script><script data-savepage-type="" type="text/plain" data-savepage-src="/js/jquery.min.js"></script>
+<script data-savepage-type="" type="text/plain" data-savepage-src="/js/highlight.pack.js"></script>
+
+<div class="body-content article_detail detail">
+    <div class="article_detail_head">
+	
+	    <a data-savepage-href="/section?id=c2511921-51f7-401f-a0c0-d3abcfa0631c" href="https://rustcc.cn/section?id=c2511921-51f7-401f-a0c0-d3abcfa0631c" class="return">&lt; 返回版块</a>
+	
+	<div class="title">
+	    <h2><a data-savepage-href="/article?id=76e5f3fb-20b9-48c9-8fc6-a0aad40ced8c" href="https://rustcc.cn/article?id=76e5f3fb-20b9-48c9-8fc6-a0aad40ced8c">【Rust每周一知】理解智能指针Box&lt;T&gt;</a></h2>
+	</div>
+	<p class="vice-title">
+	    <a data-savepage-href="/blog_with_author?author_id=207704d2-4f5e-4219-a631-6ab4ab4d8929" href="https://rustcc.cn/blog_with_author?author_id=207704d2-4f5e-4219-a631-6ab4ab4d8929">洋芋</a>
+
+	    发表于 <span class="article_created_time">2020-02-06 00:03</span>
+
+	    
+	</p>
+	<p>
+	    
+	    <small>Tags：rust，每周一知</small>
+	    
+	</p>
+    </div>
+
+    <div class="detail-body ">
+	<p>主要内容包括：</p>
+<ol>
+<li>基础概念：指针，引用，智能指针</li>
+<li>智能指针<code>Box&lt;T&gt;</code>，<code>Deref</code>和<code>Drop</code></li>
+</ol>
+<h3>1. 基础概念</h3>
+<h4>1.1 指针</h4>
+<p><strong>指针</strong>是个通用概念，它表示内存地址这种类型，其引用或“指向”其他数据。Rust中的指针是“第一类公民”（first-class values），可以将它们移动或复制，存储到数据结构中并从函数中返回。Rust提供了多种类型的指针：</p>
+<ul>
+<li>引用（Reference），共享引用<code>&amp;</code>，不可变引用<code>&amp;mut</code></li>
+<li>原生指针（Raw Pointer），<code>*const</code>和<code>*mut</code></li>
+<li>智能指针（Smart Pointer），<code>Box&lt;T&gt;</code>，<code>Rc&lt;T&gt;</code>等</li>
+</ul>
+<h4>1.2 引用</h4>
+<p>Rust中使用<code>&amp;</code>符号表示引用，也叫引用操作符。其使用场景是只使用类型的值但不获取其所有权，同时Rust的引用规则为：</p>
+<ul>
+<li>在作用域中的数据有且只能有一个可变引用；</li>
+<li>可以有多个不可变引用；</li>
+<li>不能同时拥有不可变引用和可变引用。</li>
+</ul>
+<p>注：一个引用的作用域从声明的地方开始一直持续到最后一次使用为止。</p>
+<p>参见以下示例：</p>
+<pre><code class="hljs rust"><span class="hljs-function"><span class="hljs-keyword">fn</span> <span class="hljs-title">main</span></span>() {
+	<span class="hljs-keyword">let</span> arr = [<span class="hljs-number">1</span>,<span class="hljs-number">2</span>,<span class="hljs-number">3</span>];
+	<span class="hljs-keyword">let</span> addr = &amp;arr; <span class="hljs-comment">// 通过 &amp; 得到引用，默认是不可变的</span>
+	<span class="hljs-built_in">println!</span>(<span class="hljs-string">"{:p}"</span>, addr); <span class="hljs-comment">// 内存地址</span>
+	
+	<span class="hljs-keyword">let</span> <span class="hljs-keyword">mut</span> vec = <span class="hljs-built_in">vec!</span>[<span class="hljs-number">1</span>,<span class="hljs-number">2</span>,<span class="hljs-number">3</span>]; <span class="hljs-comment">// 要获取可变引用，必须先声明可变绑定</span>
+	<span class="hljs-keyword">let</span> new_vec = &amp;<span class="hljs-keyword">mut</span> vec; <span class="hljs-comment">// 通过 &amp;mut 得到可变引用</span>
+	new_vec.push(<span class="hljs-number">4</span>);
+	<span class="hljs-built_in">println!</span>(<span class="hljs-string">"{:?}"</span>, new_vec); <span class="hljs-comment">// [1, 2, 3, 4]	</span>
+	<span class="hljs-keyword">let</span> <span class="hljs-keyword">mut</span> str1 = <span class="hljs-built_in">String</span>::from(<span class="hljs-string">"hello"</span>);
+	<span class="hljs-keyword">let</span> m1 = &amp;<span class="hljs-keyword">mut</span> str1;
+	<span class="hljs-keyword">let</span> m2 = &amp;<span class="hljs-keyword">mut</span> str1; <span class="hljs-comment">// ERROR：只能有一个可变引用</span>
+	<span class="hljs-built_in">println!</span>(<span class="hljs-string">"{}, {}"</span>, m1, m2);
+	<span class="hljs-built_in">println!</span>(<span class="hljs-string">"{}"</span>, m2); <span class="hljs-comment">// WORK：m1 作用域结束</span>
+	
+	<span class="hljs-keyword">let</span> <span class="hljs-keyword">mut</span> str2 = <span class="hljs-built_in">String</span>::from(<span class="hljs-string">"world"</span>);
+	<span class="hljs-keyword">let</span> r1 = &amp;str2;
+	<span class="hljs-keyword">let</span> r2 = &amp;str2; <span class="hljs-comment">// 没问题</span>
+	<span class="hljs-keyword">let</span> r3 = &amp;<span class="hljs-keyword">mut</span> str2; 
+	<span class="hljs-built_in">println!</span>(<span class="hljs-string">"{}, {}, and {}"</span>, r1, r2, r3); <span class="hljs-comment">// ERROR：不能同时拥有不可变引用和可变引用</span>
+	<span class="hljs-built_in">println!</span>(<span class="hljs-string">"{}"</span>, r3); <span class="hljs-comment">// WORK：r1 和 r2 作用域结束</span>
+}
+</code></pre>
+<p>从语义上说，不管是<code>&amp;</code>还是<code>&amp;mut</code>，都是对原有变量的所有权的借用，所以引用也被称为借用。</p>
+<h4>1.3 智能指针</h4>
+<p>智能指针的概念起源于C++，智能指针是一类数据结构，他们的表现类似指针，但是拥有额外的元数据和功能。</p>
+<p>在Rust中，引用和智能指针的一个的区别是引用是一类只借用数据的指针；相反，在大部分情况下，智能指针拥有他们指向的数据。Rust标准库中不同的智能指针提供了比引用更丰富的功能：</p>
+<ul>
+<li><code>Box&lt;T&gt;</code>，用于在堆上分配数据。</li>
+<li><code>Rc&lt;T&gt;</code>，一个引用计数类型，其数据可以有多个所有者。</li>
+<li><code>Ref&lt;T&gt;</code> 和 <code>RefMut&lt;T&gt;</code>，通过<code>RefCell&lt;T&gt;</code>访问，一个在运行时而不是在编译时执行借用规则的类型。</li>
+</ul>
+<h3>2. 智能指针<code>Box&lt;T&gt;</code></h3>
+<p>在Rust中，所有值默认都是栈上分配。通过创建<code>Box&lt;T&gt;</code>，可以把值装箱，使它在堆上分配。<code>Box&lt;T&gt;</code>类型是一个智能指针，因为它实现了<code>Deref</code>trait，它允许<code>Box&lt;T&gt;</code>值被当作引用对待。当<code>Box&lt;T&gt;</code>值离开作用域时，由于它实现了<code>Drop</code>trait，首先删除其指向的堆数据，然后删除自身。</p>
+<h4>2.1 Deref</h4>
+<p><code>Deref</code>这个trait，允许我们重载解引用运算符<code>*</code>。实现<code>Deref</code>的智能指针可以被当作引用来对待，也就是说可以对智能指针使用<code>*</code>运算符进行解引用。</p>
+<p><code>Box&lt;T&gt;</code>对<code>Deref</code>的实现：</p>
+<pre><code class="hljs rust"><span class="hljs-meta">#[stable(feature = <span class="hljs-meta-string">"rust1"</span>, since = <span class="hljs-meta-string">"1.0.0"</span>)]</span>
+<span class="hljs-keyword">impl</span>&lt;T: ?<span class="hljs-built_in">Sized</span>&gt; Deref <span class="hljs-keyword">for</span> <span class="hljs-built_in">Box</span>&lt;T&gt; {
+    <span class="hljs-class"><span class="hljs-keyword">type</span> <span class="hljs-title">Target</span></span> = T;
+
+    <span class="hljs-function"><span class="hljs-keyword">fn</span> <span class="hljs-title">deref</span></span>(&amp;<span class="hljs-keyword">self</span>) -&gt; &amp;T {
+        &amp;**<span class="hljs-keyword">self</span>
+    }
+}
+</code></pre>
+<p>该实现返回<strong><code>&amp;**self</code></strong>。为什么呢？由于<code>self</code>是一个<code>&amp;Box&lt;T&gt;</code>，因此对其进行一次解引用<code>*</code>将获得一个<code>Box&lt;T&gt;</code>，而第二次解引用<code>*</code>将获得一个<code>T</code>。最后，将其包装在引用<code>&amp;</code>中并返回。</p>
+<p><strong>注</strong>：如果是我们自定义的类型，要实现<code>deref</code>，则不能仿照它，否则会造成无限递归。</p>
+<h4>2.2 Drop</h4>
+<p><code>Drop</code>这个trait的主要作用是释放实现者实例拥有的资源。它只有一个方法：<code>drop</code>，当实例离开作用域时会自动调用该方法，从而调用实现者指定的代码。</p>
+<p><code>Box&lt;T&gt;</code>对<code>Drop</code>的实现：</p>
+<pre><code class="hljs rust"><span class="hljs-meta">#[stable(feature = <span class="hljs-meta-string">"rust1"</span>, since = <span class="hljs-meta-string">"1.0.0"</span>)]</span>
+<span class="hljs-keyword">unsafe</span> <span class="hljs-keyword">impl</span>&lt;<span class="hljs-meta">#[may_dangle]</span> T: ?<span class="hljs-built_in">Sized</span>&gt; <span class="hljs-built_in">Drop</span> <span class="hljs-keyword">for</span> <span class="hljs-built_in">Box</span>&lt;T&gt; {
+    <span class="hljs-function"><span class="hljs-keyword">fn</span> <span class="hljs-title">drop</span></span>(&amp;<span class="hljs-keyword">mut</span> <span class="hljs-keyword">self</span>) {
+        <span class="hljs-comment">// <span class="hljs-doctag">FIXME:</span> Do nothing, drop is currently performed by compiler.</span>
+    }
+}
+</code></pre>
+<h4>2.3 <code>Box&lt;T&gt;</code></h4>
+<p><code>Box&lt;T&gt;</code>是堆上分配的指针类型，称为“装箱”（boxed），其指针本身在栈，指向的数据在堆，在Rust中提供了最简单的堆分配类型。使用<code>Box&lt;T&gt;</code>的情况：</p>
+<ul>
+<li>递归类型和trait对象。Rust需要在编译时知道一个类型占用多少空间，<code>Box&lt;T&gt;</code>的大小是已知的。</li>
+<li>“大”的数据转移所有权。用<code>Box&lt;T&gt;</code>只需拷贝指针。</li>
+</ul>
+<p>递归类型的经典示例：</p>
+<pre><code class="hljs rust"><span class="hljs-keyword">use</span> List::{Cons, Nil};
+
+<span class="hljs-meta">#[derive(Debug)]</span>
+<span class="hljs-class"><span class="hljs-keyword">enum</span> <span class="hljs-title">List</span></span>&lt;T&gt; {
+    Cons(T, <span class="hljs-built_in">Box</span>&lt;List&lt;T&gt;&gt;),
+    Nil,
+}
+
+<span class="hljs-function"><span class="hljs-keyword">fn</span> <span class="hljs-title">main</span></span>() {
+	<span class="hljs-keyword">let</span> recursive_list: List&lt;<span class="hljs-built_in">i32</span>&gt; = Cons(<span class="hljs-number">1</span>, <span class="hljs-built_in">Box</span>::new(Cons(<span class="hljs-number">2</span>, <span class="hljs-built_in">Box</span>::new(Nil))));
+	<span class="hljs-built_in">println!</span>(<span class="hljs-string">"{:?}"</span>, recursive_list); <span class="hljs-comment">// 打印出：Cons(1, Cons(2, Nil))</span>
+}
+</code></pre>
+<p>trait对象的示例：</p>
+<pre><code class="hljs rust"><span class="hljs-class"><span class="hljs-keyword">trait</span> <span class="hljs-title">T</span></span> {
+    <span class="hljs-function"><span class="hljs-keyword">fn</span> <span class="hljs-title">m</span></span>(&amp;<span class="hljs-keyword">self</span>) -&gt; <span class="hljs-built_in">u64</span>;
+}
+  
+<span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">S</span></span> {
+    i: <span class="hljs-built_in">u64</span>
+}
+  
+<span class="hljs-keyword">impl</span> T <span class="hljs-keyword">for</span> S {
+    <span class="hljs-function"><span class="hljs-keyword">fn</span> <span class="hljs-title">m</span></span>(&amp;<span class="hljs-keyword">self</span>) -&gt; <span class="hljs-built_in">u64</span> { <span class="hljs-keyword">self</span>.i }
+}
+
+<span class="hljs-function"><span class="hljs-keyword">fn</span> <span class="hljs-title">f</span></span>(x: <span class="hljs-built_in">Box</span>&lt;dyn T&gt;) {
+    <span class="hljs-built_in">println!</span>(<span class="hljs-string">"{}"</span>, x.m())
+}
+  
+<span class="hljs-function"><span class="hljs-keyword">fn</span> <span class="hljs-title">main</span></span>() {
+    <span class="hljs-keyword">let</span> s = S{i : <span class="hljs-number">100</span>};
+    <span class="hljs-built_in">println!</span>(<span class="hljs-string">"{}"</span>, s.m());
+
+    <span class="hljs-keyword">let</span> b: <span class="hljs-built_in">Box</span>&lt;S&gt; = <span class="hljs-built_in">Box</span>::new(S{i: <span class="hljs-number">100</span>});
+    f(b);
+}
+</code></pre>
+<p>本文示例代码：https://github.com/lesterli/rust-practice/tree/master/head-first/std-box</p>
+
+    </div>
+
+    
+
+    <div class="comments">
+	<div class="">
+	    <h3 class="left">评论区</h3>
+	    <a class="right new-comment" data-savepage-href="/p/comment/new?article_id=76e5f3fb-20b9-48c9-8fc6-a0aad40ced8c" href="https://rustcc.cn/p/comment/new?article_id=76e5f3fb-20b9-48c9-8fc6-a0aad40ced8c">写评论</a>
+	    <div style="clear:both;"></div>
+	</div>
+
+	
+	    <p class="useless">还没有评论</p>
+	
+    </div>
+
+    <div class="comment_paginator_part">
+	<div class="comment_paginator right">
+	    
+	    <a data-savepage-href="/article?id=76e5f3fb-20b9-48c9-8fc6-a0aad40ced8c&current_page=1" href="https://rustcc.cn/article?id=76e5f3fb-20b9-48c9-8fc6-a0aad40ced8c&current_page=1" class="current_page">
+		1
+	    </a>
+	    
+	    共 0 条评论, 1 页
+	</div>
+	<div style="clear:both;"></div>
+    </div>
+</div>
+
+<script data-savepage-type="application/javascript" type="text/plain"></script>
+
+</div>
+<div id="footer">
+    <div class="footer">
+    <div class="site-desc">
+	<p class="links">
+		友情链接：
+			<a target="_blank" href="http://tinylab.org/">泰晓科技</a>
+			| <a target="_blank" href="https://ruby-china.org/">Ruby China</a>
+			| <a target="_blank" href="https://eleduck.com/">电鸭远程社区</a>
+			| <a target="_blank" href="http://ipfs.cn/">IPFS中文社区</a>
+	</p>
+	<p class="links">
+	    <a data-savepage-href="/acknowledgement" href="https://rustcc.cn/acknowledgement">鸣谢：</a>
+	    <a data-savepage-href="/acknowledgement" href="https://rustcc.cn/acknowledgement">迅达云</a>
+	    <a data-savepage-href="/acknowledgement" href="https://rustcc.cn/acknowledgement">赛贝</a>
+	    <a data-savepage-href="/acknowledgement" href="https://rustcc.cn/acknowledgement">LongHash</a>
+	</p>
+	    <p> ©2016~2020 Rust.cc 版权所有   
+	    <span class="powered">Powered by
+		<a href="https://github.com/daogangtang/forustm">Forustm</a> &amp;
+		<a href="https://github.com/daogangtang/rusoda">Rusoda</a> &amp;
+		<a href="https://github.com/sappworks/sapper">Sapper</a>
+	    </span>
+	</p>
+		<p>
+        <span><a data-savepage-href="https://beian.miit.gov.cn" href="https://beian.miit.gov.cn/">蜀ICP备20010673号-1</a></span>
+		</p>
+
+    </div>
+</div>
+
+<script data-savepage-type="" type="text/plain"></script>
+
+</div>
+
+
+
+
+</body></html>

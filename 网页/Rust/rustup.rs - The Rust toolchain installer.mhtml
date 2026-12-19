@@ -1,0 +1,624 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://rustup.rs/
+Subject: rustup.rs - The Rust toolchain installer
+Date: Sat, 12 Sep 2026 11:15:18 +0200
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--WPRNeJfft0SbviybhTwCIiDH5JdFSK61VUsj2WUTRT----"
+
+
+------MultipartBoundary--WPRNeJfft0SbviybhTwCIiDH5JdFSK61VUsj2WUTRT----
+Content-Type: text/html
+Content-ID: <frame-E67775DD8CA75CD1E4DE79DF209FDC85@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://rustup.rs/
+
+<!DOCTYPE html><html><head><meta http-equiv=3D"Content-Type" content=3D"tex=
+t/html; charset=3DUTF-8">
+ =20
+  <title>rustup.rs - The Rust toolchain installer</title>
+  <meta name=3D"keywords" content=3D"Rust, Rust programming language, rustl=
+ang, rust-lang, Mozilla Rust, rustup">
+  <meta name=3D"description" content=3D"The Rust toolchain installer">
+  <link rel=3D"stylesheet" href=3D"https://rustup.rs/normalize.css">
+  <link rel=3D"stylesheet" href=3D"https://rustup.rs/rustup.css">
+  <link rel=3D"icon" type=3D"image/png" sizes=3D"32x32" href=3D"https://rus=
+t-lang.org/static/images/favicon-32x32.png">
+  <link rel=3D"icon" type=3D"image/svg+xml" href=3D"https://rust-lang.org/s=
+tatic/images/favicon.svg">
+  <link rel=3D"mask-icon" href=3D"https://rust-lang.org/static/images/safar=
+i-pinned-tab.svg" color=3D"#000">
+
+</head>
+
+<body id=3D"idx">
+
+<main>
+<header>
+  <div>
+    <h1>rustup</h1>
+    <h2>An installer for the systems programming language <a href=3D"https:=
+//rust-lang.org/">Rust</a></h2>
+  </div>
+</header>
+<a id=3D"platform-button" class=3D"display-none" href=3D"https://rustup.rs/=
+#">
+  click or press "n" to cycle platforms
+</a>
+
+<div id=3D"platform-instructions-unix" class=3D"instructions display-none">
+  <p>Run the following in your terminal, then follow the onscreen instructi=
+ons.</p>
+    <div class=3D"copy-container">
+      <pre class=3D"rustup-command">curl --proto '=3Dhttps' --tlsv1.2 -sSf =
+https://sh.rustup.rs | sh</pre>
+      <button id=3D"copy-button-unix" class=3D"copy-button" title=3D"Copy c=
+url command to clipboard to download Rustup" type=3D"button">
+        <div class=3D"copy-icon">
+          <svg width=3D"24" height=3D"25" viewBox=3D"0 0 24 25" xmlns=3D"ht=
+tp://www.w3.org/2000/svg" alt=3D"Copy curl command to clipboard to download=
+ Rustup">
+            <path d=3D"M18 20h2v3c0 1-1 2-2 2H2c-.998 0-2-1-2-2V5c0-.911.75=
+5-1.667 1.667-1.667h5A3.323 3.323 0 0110 0a3.323 3.323 0 013.333 3.333h5C19=
+.245 3.333 20 4.09 20 5v8.333h-2V9H2v14h16v-3zM3 7h14c0-.911-.793-1.667-1.7=
+5-1.667H13.5c-.957 0-1.75-.755-1.75-1.666C11.75 2.755 10.957 2 10 2s-1.75.7=
+55-1.75 1.667c0 .911-.793 1.666-1.75 1.666H4.75C3.793 5.333 3 6.09 3 7z"></=
+path><path d=3D"M4 19h6v2H4zM12 11H4v2h8zM4 17h4v-2H4zM15 15v-3l-4.5 4.5L15=
+ 21v-3l8.027-.032L23 15z"></path>
+          </svg>
+        </div>
+        <div id=3D"copy-status-message-unix" class=3D"copy-button-text">Cop=
+ied!</div>
+      </button>
+    </div>
+  <p class=3D"other-platforms-help">You appear to be running Unix. If not, =
+<a class=3D"default-platform-button" href=3D"https://rustup.rs/#">display a=
+ll supported installers</a>.</p>
+</div>
+
+<div id=3D"platform-instructions-win32" class=3D"instructions display-none"=
+>
+  <p>
+    To install Rust, download and run
+    <a class=3D"windows-download" href=3D"https://win.rustup.rs/i686">rustu=
+p=E2=80=91init.exe</a>
+    then follow the onscreen instructions.
+  </p>
+  <p>You may also need the <a href=3D"https://rust-lang.github.io/rustup/in=
+stallation/windows-msvc.html">Visual Studio prerequisites</a>.</p>
+  <hr>
+  <p>If you're a Windows Subsystem for Linux user run the following in your=
+ terminal, then follow the onscreen instructions to install Rust.</p>
+  <div class=3D"copy-container">
+    <pre class=3D"rustup-command">curl --proto '=3Dhttps' --tlsv1.2 -sSf ht=
+tps://sh.rustup.rs | sh</pre>
+    <button id=3D"copy-button-win32" class=3D"copy-button" title=3D"Copy cu=
+rl command to clipboard to download Rustup" type=3D"button">
+      <div class=3D"copy-icon">
+        <svg width=3D"24" height=3D"25" viewBox=3D"0 0 24 25" xmlns=3D"http=
+://www.w3.org/2000/svg" alt=3D"Copy curl command to clipboard to download R=
+ustup">
+          <path d=3D"M18 20h2v3c0 1-1 2-2 2H2c-.998 0-2-1-2-2V5c0-.911.755-=
+1.667 1.667-1.667h5A3.323 3.323 0 0110 0a3.323 3.323 0 013.333 3.333h5C19.2=
+45 3.333 20 4.09 20 5v8.333h-2V9H2v14h16v-3zM3 7h14c0-.911-.793-1.667-1.75-=
+1.667H13.5c-.957 0-1.75-.755-1.75-1.666C11.75 2.755 10.957 2 10 2s-1.75.755=
+-1.75 1.667c0 .911-.793 1.666-1.75 1.666H4.75C3.793 5.333 3 6.09 3 7z"></pa=
+th><path d=3D"M4 19h6v2H4zM12 11H4v2h8zM4 17h4v-2H4zM15 15v-3l-4.5 4.5L15 2=
+1v-3l8.027-.032L23 15z"></path>
+        </svg>
+      </div>
+      <div id=3D"copy-status-message-win32" class=3D"copy-button-text">Copi=
+ed!</div>
+    </button>
+  </div>
+  <p class=3D"other-platforms-help">You appear to be running Windows 32-bit=
+. If not, <a class=3D"default-platform-button" href=3D"https://rustup.rs/#"=
+>display all supported installers</a>.</p>
+</div>
+
+<div id=3D"platform-instructions-win64" class=3D"instructions display-block=
+">
+  <p>
+    To install Rust, download and run
+    <a class=3D"windows-download" href=3D"https://win.rustup.rs/x86_64">rus=
+tup=E2=80=91init.exe</a>
+    then follow the onscreen instructions.
+  </p>
+  <p>You may also need the <a href=3D"https://rust-lang.github.io/rustup/in=
+stallation/windows-msvc.html">Visual Studio prerequisites</a>.</p>
+  <hr>
+  <p>If you're a Windows Subsystem for Linux user run the following in your=
+ terminal, then follow the onscreen instructions to install Rust.</p>
+  <div class=3D"copy-container">
+    <pre class=3D"rustup-command">curl --proto '=3Dhttps' --tlsv1.2 -sSf ht=
+tps://sh.rustup.rs | sh</pre>
+    <button id=3D"copy-button-win64" class=3D"copy-button" title=3D"Copy cu=
+rl command to clipboard to download Rustup" type=3D"button">
+      <div class=3D"copy-icon">
+        <svg width=3D"24" height=3D"25" viewBox=3D"0 0 24 25" xmlns=3D"http=
+://www.w3.org/2000/svg" alt=3D"Copy curl command to clipboard to download R=
+ustup">
+          <path d=3D"M18 20h2v3c0 1-1 2-2 2H2c-.998 0-2-1-2-2V5c0-.911.755-=
+1.667 1.667-1.667h5A3.323 3.323 0 0110 0a3.323 3.323 0 013.333 3.333h5C19.2=
+45 3.333 20 4.09 20 5v8.333h-2V9H2v14h16v-3zM3 7h14c0-.911-.793-1.667-1.75-=
+1.667H13.5c-.957 0-1.75-.755-1.75-1.666C11.75 2.755 10.957 2 10 2s-1.75.755=
+-1.75 1.667c0 .911-.793 1.666-1.75 1.666H4.75C3.793 5.333 3 6.09 3 7z"></pa=
+th><path d=3D"M4 19h6v2H4zM12 11H4v2h8zM4 17h4v-2H4zM15 15v-3l-4.5 4.5L15 2=
+1v-3l8.027-.032L23 15z"></path>
+        </svg>
+      </div>
+      <div id=3D"copy-status-message-win64" class=3D"copy-button-text" styl=
+e=3D"opacity: 0;">Copied!</div>
+    </button>
+  </div>
+  <p class=3D"other-platforms-help">You appear to be running Windows 64-bit=
+. If not, <a class=3D"default-platform-button" href=3D"https://rustup.rs/#"=
+>display all supported installers</a>.</p>
+</div>
+
+<div id=3D"platform-instructions-win-arm64" class=3D"instructions display-n=
+one">
+  <p>
+    To install Rust, download and run
+    <a class=3D"windows-download" href=3D"https://win.rustup.rs/aarch64">ru=
+stup=E2=80=91init.exe</a>
+    then follow the onscreen instructions.
+  </p>
+  <p>You may also need the <a href=3D"https://rust-lang.github.io/rustup/in=
+stallation/windows-msvc.html">Visual Studio prerequisites</a>.</p>
+  <hr>
+  <p>If you're a Windows Subsystem for Linux user run the following in your=
+ terminal, then follow the onscreen instructions to install Rust.</p>
+  <div class=3D"copy-container">
+    <pre class=3D"rustup-command">curl --proto '=3Dhttps' --tlsv1.2 -sSf ht=
+tps://sh.rustup.rs | sh</pre>
+    <button id=3D"copy-button-win-arm64" class=3D"copy-button" title=3D"Cop=
+y curl command to clipboard to download Rustup" type=3D"button">
+      <div class=3D"copy-icon">
+        <svg width=3D"24" height=3D"25" viewBox=3D"0 0 24 25" xmlns=3D"http=
+://www.w3.org/2000/svg" alt=3D"Copy curl command to clipboard to download R=
+ustup">
+          <path d=3D"M18 20h2v3c0 1-1 2-2 2H2c-.998 0-2-1-2-2V5c0-.911.755-=
+1.667 1.667-1.667h5A3.323 3.323 0 0110 0a3.323 3.323 0 013.333 3.333h5C19.2=
+45 3.333 20 4.09 20 5v8.333h-2V9H2v14h16v-3zM3 7h14c0-.911-.793-1.667-1.75-=
+1.667H13.5c-.957 0-1.75-.755-1.75-1.666C11.75 2.755 10.957 2 10 2s-1.75.755=
+-1.75 1.667c0 .911-.793 1.666-1.75 1.666H4.75C3.793 5.333 3 6.09 3 7z"></pa=
+th><path d=3D"M4 19h6v2H4zM12 11H4v2h8zM4 17h4v-2H4zM15 15v-3l-4.5 4.5L15 2=
+1v-3l8.027-.032L23 15z"></path>
+        </svg>
+      </div>
+      <div id=3D"copy-status-message-win-arm64" class=3D"copy-button-text">=
+Copied!</div>
+    </button>
+  </div>
+  <p class=3D"other-platforms-help">You appear to be running Windows on Arm=
+. If not, <a class=3D"default-platform-button" href=3D"https://rustup.rs/#"=
+>display all supported installers</a>.</p>
+</div>
+
+<div id=3D"platform-instructions-unknown" class=3D"instructions display-non=
+e">
+  <!-- unrecognized platform: ask for help -->
+  <p>I don't recognize your platform.</p>
+  <p>
+    rustup runs on Windows, Linux, macOS, FreeBSD, NetBSD, Solaris and illu=
+mos. If
+    you are on one of these platforms and are seeing this then please
+    <a href=3D"https://github.com/rust-lang/rustup/issues/new">report an is=
+sue</a>,
+    along with the following values:
+  </p>
+
+  <div>
+    <div>navigator.platform:</div>
+    <div id=3D"nav-plat">Win32</div>
+    <div>navigator.appVersion:</div>
+    <div id=3D"nav-app">5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3=
+6 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36</div>
+  </div>
+
+  <!-- duplicate the default cross-platform instructions -->
+    <p>If you are running Unix,<br>run the following in your terminal, then=
+ follow the onscreen instructions.</p>
+    <div class=3D"copy-container">
+      <pre class=3D"rustup-command">curl --proto '=3Dhttps' --tlsv1.2 -sSf =
+https://sh.rustup.rs | sh</pre>
+      <button id=3D"copy-button-unknown" class=3D"copy-button" title=3D"Cop=
+y curl command to clipboard to download Rustup" type=3D"button">
+        <div class=3D"copy-icon">
+          <svg width=3D"24" height=3D"25" viewBox=3D"0 0 24 25" xmlns=3D"ht=
+tp://www.w3.org/2000/svg" alt=3D"Copy curl command to clipboard to download=
+ Rustup">
+            <path d=3D"M18 20h2v3c0 1-1 2-2 2H2c-.998 0-2-1-2-2V5c0-.911.75=
+5-1.667 1.667-1.667h5A3.323 3.323 0 0110 0a3.323 3.323 0 013.333 3.333h5C19=
+.245 3.333 20 4.09 20 5v8.333h-2V9H2v14h16v-3zM3 7h14c0-.911-.793-1.667-1.7=
+5-1.667H13.5c-.957 0-1.75-.755-1.75-1.666C11.75 2.755 10.957 2 10 2s-1.75.7=
+55-1.75 1.667c0 .911-.793 1.666-1.75 1.666H4.75C3.793 5.333 3 6.09 3 7z"></=
+path><path d=3D"M4 19h6v2H4zM12 11H4v2h8zM4 17h4v-2H4zM15 15v-3l-4.5 4.5L15=
+ 21v-3l8.027-.032L23 15z"></path>
+          </svg>
+        </div>
+        <div id=3D"copy-status-message-unknown" class=3D"copy-button-text">=
+Copied!</div>
+      </button>
+    </div>
+
+  <hr>
+
+  <div>
+    <p>
+      If you are running Windows 64-bit,<br>download and run
+      <a class=3D"windows-download" href=3D"https://win.rustup.rs/x86_64">r=
+ustup=E2=80=91init.exe</a>
+      then follow the onscreen instructions.
+    </p>
+  </div>
+
+  <hr>
+
+  <div>
+    <p>
+      If you are running Windows on Arm,<br>download and run
+      <a class=3D"windows-download" href=3D"https://win.rustup.rs/aarch64">=
+rustup=E2=80=91init.exe</a>
+      then follow the onscreen instructions.
+    </p>
+  </div>
+
+  <hr>
+
+  <div>
+    <p>
+      If you are running Windows 32-bit,<br>download and run
+      <a class=3D"windows-download" href=3D"https://win.rustup.rs/i686">rus=
+tup=E2=80=91init.exe</a>
+      then follow the onscreen instructions.
+    </p>
+  </div>
+
+</div>
+
+<div id=3D"platform-instructions-default" class=3D"instructions display-non=
+e">
+    <p>To install Rust, if you are running Unix,<br>run the following
+    in your terminal, then follow the onscreen instructions.</p>
+    <div class=3D"copy-container">
+      <pre class=3D"rustup-command">curl --proto '=3Dhttps' --tlsv1.2 -sSf =
+https://sh.rustup.rs | sh</pre>
+      <button id=3D"copy-button-default" class=3D"copy-button" title=3D"Cop=
+y curl command to clipboard to download Rustup" type=3D"button">
+        <div class=3D"copy-icon">
+          <svg width=3D"24" height=3D"25" viewBox=3D"0 0 24 25" xmlns=3D"ht=
+tp://www.w3.org/2000/svg" alt=3D"Copy curl command to clipboard to download=
+ Rustup">
+            <path d=3D"M18 20h2v3c0 1-1 2-2 2H2c-.998 0-2-1-2-2V5c0-.911.75=
+5-1.667 1.667-1.667h5A3.323 3.323 0 0110 0a3.323 3.323 0 013.333 3.333h5C19=
+.245 3.333 20 4.09 20 5v8.333h-2V9H2v14h16v-3zM3 7h14c0-.911-.793-1.667-1.7=
+5-1.667H13.5c-.957 0-1.75-.755-1.75-1.666C11.75 2.755 10.957 2 10 2s-1.75.7=
+55-1.75 1.667c0 .911-.793 1.666-1.75 1.666H4.75C3.793 5.333 3 6.09 3 7z"></=
+path><path d=3D"M4 19h6v2H4zM12 11H4v2h8zM4 17h4v-2H4zM15 15v-3l-4.5 4.5L15=
+ 21v-3l8.027-.032L23 15z"></path>
+          </svg>
+        </div>
+        <div id=3D"copy-status-message-default" class=3D"copy-button-text">=
+Copied!</div>
+      </button>
+    </div>
+
+  <hr>
+
+  <div>
+    <p>
+      If you are running Windows 64-bit,<br>download and run
+      <a class=3D"windows-download" href=3D"https://win.rustup.rs/x86_64">r=
+ustup=E2=80=91init.exe</a>
+      then follow the onscreen instructions.
+    </p>
+  </div>
+
+  <hr>
+
+  <div>
+    <p>
+      If you are running Windows on Arm,<br>download and run
+      <a class=3D"windows-download" href=3D"https://win.rustup.rs/aarch64">=
+rustup=E2=80=91init.exe</a>
+      then follow the onscreen instructions.
+    </p>
+  </div>
+
+  <hr>
+
+  <div>
+    <p>
+      If you are running Windows 32-bit,<br>download and run
+      <a class=3D"windows-download" href=3D"https://win.rustup.rs/i686">rus=
+tup=E2=80=91init.exe</a>
+      then follow the onscreen instructions.
+    </p>
+  </div>
+</div>
+
+<p id=3D"help">
+  Need help?<br>
+  Ask the <a href=3D"https://rust-lang.org/community">community</a>!
+</p>
+
+<p id=3D"about">
+  <img class=3D"rust-logo" src=3D"https://rust-lang.org/logos/rust-logo-blk=
+.svg" alt=3D"">
+  rustup is an official Rust project.
+  <br>
+  <a href=3D"https://rust-lang.github.io/rustup/installation/other.html">ot=
+her installation options</a>
+  &nbsp;=C2=B7&nbsp;
+  <a href=3D"https://rust-lang.github.io/rustup-components-history/">compon=
+ent availability</a>
+  &nbsp;=C2=B7&nbsp;
+  <a href=3D"https://rust-lang.github.io/rustup/">about rustup</a>
+</p>
+</main>
+
+
+
+</body></html>
+------MultipartBoundary--WPRNeJfft0SbviybhTwCIiDH5JdFSK61VUsj2WUTRT----
+Content-Type: image/svg+xml
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://rust-lang.org/logos/rust-logo-blk.svg
+
+<svg height=3D"144" width=3D"144" xmlns=3D"http://www.w3.org/2000/svg"><pat=
+h d=3D"m71.05 23.68c-26.06 0-47.27 21.22-47.27 47.27s21.22 47.27 47.27 47.2=
+7 47.27-21.22 47.27-47.27-21.22-47.27-47.27-47.27zm-.07 4.2a3.1 3.11 0 0 1 =
+3.02 3.11 3.11 3.11 0 0 1 -6.22 0 3.11 3.11 0 0 1 3.2-3.11zm7.12 5.12a38.27=
+ 38.27 0 0 1 26.2 18.66l-3.67 8.28c-.63 1.43.02 3.11 1.44 3.75l7.06 3.13a38=
+.27 38.27 0 0 1 .08 6.64h-3.93c-.39 0-.55.26-.55.64v1.8c0 4.24-2.39 5.17-4.=
+49 5.4-2 .23-4.21-.84-4.49-2.06-1.18-6.63-3.14-8.04-6.24-10.49 3.85-2.44 7.=
+85-6.05 7.85-10.87 0-5.21-3.57-8.49-6-10.1-3.42-2.25-7.2-2.7-8.22-2.7h-40.6=
+a38.27 38.27 0 0 1 21.41-12.08l4.79 5.02c1.08 1.13 2.87 1.18 4 .09zm-44.2 2=
+3.02a3.11 3.11 0 0 1 3.02 3.11 3.11 3.11 0 0 1 -6.22 0 3.11 3.11 0 0 1 3.2-=
+3.11zm74.15.14a3.11 3.11 0 0 1 3.02 3.11 3.11 3.11 0 0 1 -6.22 0 3.11 3.11 =
+0 0 1 3.2-3.11zm-68.29.5h5.42v24.44h-10.94a38.27 38.27 0 0 1 -1.24-14.61l6.=
+7-2.98c1.43-.64 2.08-2.31 1.44-3.74zm22.62.26h12.91c.67 0 4.71.77 4.71 3.8 =
+0 2.51-3.1 3.41-5.65 3.41h-11.98zm0 17.56h9.89c.9 0 4.83.26 6.08 5.28.39 1.=
+54 1.26 6.56 1.85 8.17.59 1.8 2.98 5.4 5.53 5.4h16.14a38.27 38.27 0 0 1 -3.=
+54 4.1l-6.57-1.41c-1.53-.33-3.04.65-3.37 2.18l-1.56 7.28a38.27 38.27 0 0 1 =
+-31.91-.15l-1.56-7.28c-.33-1.53-1.83-2.51-3.36-2.18l-6.43 1.38a38.27 38.27 =
+0 0 1 -3.32-3.92h31.27c.35 0 .59-.06.59-.39v-11.06c0-.32-.24-.39-.59-.39h-9=
+.15zm-14.43 25.33a3.11 3.11 0 0 1 3.02 3.11 3.11 3.11 0 0 1 -6.22 0 3.11 3.=
+11 0 0 1 3.2-3.11zm46.05.14a3.11 3.11 0 0 1 3.02 3.11 3.11 3.11 0 0 1 -6.22=
+ 0 3.11 3.11 0 0 1 3.2-3.11z"/><path d=3D"m115.68 70.95a44.63 44.63 0 0 1 -=
+44.63 44.63 44.63 44.63 0 0 1 -44.63-44.63 44.63 44.63 0 0 1 44.63-44.63 44=
+.63 44.63 0 0 1 44.63 44.63zm-.84-4.31 6.96 4.31-6.96 4.31 5.98 5.59-7.66 2=
+.87 4.78 6.65-8.09 1.32 3.4 7.46-8.19-.29 1.88 7.98-7.98-1.88.29 8.19-7.46-=
+3.4-1.32 8.09-6.65-4.78-2.87 7.66-5.59-5.98-4.31 6.96-4.31-6.96-5.59 5.98-2=
+.87-7.66-6.65 4.78-1.32-8.09-7.46 3.4.29-8.19-7.98 1.88 1.88-7.98-8.19.29 3=
+.4-7.46-8.09-1.32 4.78-6.65-7.66-2.87 5.98-5.59-6.96-4.31 6.96-4.31-5.98-5.=
+59 7.66-2.87-4.78-6.65 8.09-1.32-3.4-7.46 8.19.29-1.88-7.98 7.98 1.88-.29-8=
+.19 7.46 3.4 1.32-8.09 6.65 4.78 2.87-7.66 5.59 5.98 4.31-6.96 4.31 6.96 5.=
+59-5.98 2.87 7.66 6.65-4.78 1.32 8.09 7.46-3.4-.29 8.19 7.98-1.88-1.88 7.98=
+ 8.19-.29-3.4 7.46 8.09 1.32-4.78 6.65 7.66 2.87z" fill-rule=3D"evenodd" st=
+roke=3D"#000" stroke-linecap=3D"round" stroke-linejoin=3D"round" stroke-wid=
+th=3D"3"/></svg>
+------MultipartBoundary--WPRNeJfft0SbviybhTwCIiDH5JdFSK61VUsj2WUTRT----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://rustup.rs/rustup.css
+
+@charset "utf-8";
+
+@font-face { font-family: "Fira Sans"; font-style: normal; font-weight: 300=
+; src: local("Fira Sans Light"), url("fonts/FiraSans-Light.woff") format("w=
+off"); }
+
+@font-face { font-family: "Fira Sans"; font-style: normal; font-weight: 400=
+; src: local("Fira Sans"), url("fonts/FiraSans-Regular.woff") format("woff"=
+); }
+
+@font-face { font-family: "Fira Sans"; font-style: normal; font-weight: 500=
+; src: local("Fira Sans Medium"), url("fonts/FiraSans-Medium.woff") format(=
+"woff"); }
+
+@font-face { font-family: "Fira Mono"; font-style: normal; font-weight: 400=
+; src: local("Fira Mono"), url("fonts/FiraMono-Regular.ttf") format("truety=
+pe"); }
+
+@font-face { font-family: "Work Sans"; font-style: normal; font-weight: 500=
+; src: local("Work Sans Medium"), url("fonts/WorkSans-Medium.ttf") format("=
+truetype"); }
+
+@font-face { font-family: "Alfa Slab One"; font-style: normal; font-weight:=
+ 400; src: local("Alfa Slab One"), url("fonts/AlfaSlabOne-Regular.woff2") f=
+ormat("woff2"), url("fonts/AlfaSlabOne-Regular.woff") format("woff"); }
+
+:root { --rustup-teal: #0b7261; --rustup-teal-hover: #0d8b75; --gray: #5151=
+51; --white: white; --black: black; --body-background-color: var(--white); =
+--body-color: var(--gray); --heading-color: var(--black); --code-color: var=
+(--black); --code-shadow-color: #f1eeee; --link-color: var(--rustup-teal); =
+--link-color-hover: var(--rustup-teal-hover); --hr-color: var(--rustup-teal=
+); --platform-button-background-color: var(--gray); --platform-button-color=
+: var(--white); --copy-button-text-color: var(--rustup-teal); --rust-logo-f=
+ilter: initial; }
+
+@media (prefers-color-scheme: dark) {
+  :root { --rustup-teal: #2d9b8e; --rustup-teal-hover: #4aad9f; --gray: #e8=
+e6e3; --white: white; --black: #181a1b; --body-background-color: var(--blac=
+k); --body-color: var(--gray); --heading-color: var(--white); --code-color:=
+ var(--white); --code-shadow-color: rgba(213, 203, 198, 0.1); --link-color:=
+ var(--rustup-teal); --link-color-hover: var(--rustup-teal-hover); --hr-col=
+or: var(--rustup-teal); --platform-button-background-color: var(--gray); --=
+platform-button-color: var(--black); --copy-button-text-color: var(--rustup=
+-teal); --rust-logo-filter: drop-shadow(1px 0 0px #fff) drop-shadow(0 1px 0=
+ #fff) drop-shadow(-1px 0 0 #fff) drop-shadow(0 -1px 0 #fff); }
+}
+
+body { margin-top: 2em; background-color: var(--body-background-color); col=
+or: var(--body-color); font-family: "Fira Sans", "Helvetica Neue", Helvetic=
+a, Arial, sans-serif; font-weight: 300; font-size: 25px; }
+
+pre { font-family: "Fira Mono", ui-monospace, SFMono-Regular, Menlo, Monaco=
+, Consolas, "Liberation Mono", "Courier New", monospace; font-weight: 400; =
+}
+
+header > div { display: flex; flex-direction: column; align-items: flex-sta=
+rt; }
+
+header > div > h1 { font-family: "Alfa Slab One", serif; color: var(--headi=
+ng-color); font-size: 4rem; margin-bottom: 0px; margin-top: 1rem; line-heig=
+ht: 1; font-weight: 300; letter-spacing: 1px; }
+
+header > div > h2 { color: var(--heading-color); font-size: 2rem; font-weig=
+ht: 300; }
+
+a { color: var(--link-color); text-decoration: underline; }
+
+a:hover { color: var(--link-color-hover); text-decoration: underline; }
+
+main { width: 80%; max-width: 1200px; padding: 0px 20px; margin-left: auto;=
+ margin-right: auto; }
+
+body#idx p { margin-top: 2em; margin-bottom: 2em; }
+
+body#idx p.other-platforms-help { font-size: 0.6em; }
+
+.instructions { margin-left: auto; margin-right: auto; text-align: center; =
+border-radius: 3px; border: 1px solid rgb(204, 204, 204); box-shadow: rgb(2=
+04, 204, 204) 0px 1px 4px 0px; }
+
+.instructions > * { margin-left: auto; margin-right: auto; }
+
+hr { border-color: var(--hr-color); margin-top: 2em; margin-bottom: 2em; }
+
+.instructions > p { width: 80%; }
+
+.rustup-command::before { color: var(--code-color); content: " $ "; margin-=
+left: 15px; }
+
+.rustup-command { color: var(--code-color); padding: 1rem 1rem 1rem 0px; te=
+xt-align: center; border-radius: 3px 0px 0px 3px; box-shadow: inset 0px 0px=
+ 20px 0px var(--code-shadow-color); overflow: auto hidden; font-size: 0.6em=
+; white-space: nowrap; height: 26px; line-height: 26px; }
+
+.instructions div.copy-container { display: flex; align-items: center; widt=
+h: 90%; justify-content: center; }
+
+.instructions button.copy-button { display: flex; align-items: center; just=
+ify-content: center; position: relative; aspect-ratio: 51 / 58; height: 58p=
+x; margin: 0px; border-width: 0px; cursor: pointer; background-color: var(-=
+-code-shadow-color); }
+
+div.copy-icon { transform: translateX(2px); }
+
+div.copy-icon svg { fill: var(--body-color); display: block; }
+
+button.copy-button:hover svg { fill: var(--rustup-teal); }
+
+.instructions div.copy-button-text { transition: opacity 0.2s ease-in-out; =
+position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); m=
+argin-bottom: 8px; color: var(--rustup-teal); font-size: 14px; opacity: 0; =
+}
+
+.instructions a.windows-download { display: block; padding-top: 0.4rem; pad=
+ding-bottom: 0.6rem; font-family: "Work Sans", "Fira Sans", "Helvetica Neue=
+", Helvetica, Arial, sans-serif; font-weight: 500; letter-spacing: 0.1rem; =
+}
+
+#platform-instructions-unknown > div:first-of-type { font-size: 16px; line-=
+height: 2rem; }
+
+#help { font-size: 20px; text-align: center; }
+
+#about { font-size: 16px; line-height: 2em; text-align: center; }
+
+#about > img { width: 30px; height: 30px; transform: translateY(11px); }
+
+#platform-button { background-color: var(--platform-button-background-color=
+); color: var(--platform-button-color); margin-left: auto; margin-right: au=
+to; padding: 1em; }
+
+.display-none { display: none; }
+
+.display-block { display: block; }
+
+.display-inline { display: inline; }
+
+.rust-logo { filter: var(--rust-logo-filter); }
+------MultipartBoundary--WPRNeJfft0SbviybhTwCIiDH5JdFSK61VUsj2WUTRT----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://rustup.rs/normalize.css
+
+@charset "utf-8";
+
+html { line-height: 1.15; text-size-adjust: 100%; }
+
+body { margin: 0px; }
+
+main { display: block; }
+
+h1 { font-size: 2em; margin: 0.67em 0px; }
+
+hr { box-sizing: content-box; height: 0px; overflow: visible; }
+
+pre { font-family: monospace, monospace; font-size: 1em; }
+
+a { background-color: transparent; }
+
+abbr[title] { border-bottom-width: medium; border-bottom-style: none; borde=
+r-bottom-color: currentcolor; text-decoration: underline dotted; }
+
+b, strong { font-weight: bolder; }
+
+code, kbd, samp { font-family: monospace, monospace; font-size: 1em; }
+
+small { font-size: 80%; }
+
+sub, sup { font-size: 75%; line-height: 0; position: relative; vertical-ali=
+gn: baseline; }
+
+sub { bottom: -0.25em; }
+
+sup { top: -0.5em; }
+
+img { border-style: none; }
+
+button, input, optgroup, select, textarea { font-family: inherit; font-size=
+: 100%; line-height: 1.15; margin: 0px; }
+
+button, input { overflow: visible; }
+
+button, select { text-transform: none; }
+
+button, [type=3D"button"], [type=3D"reset"], [type=3D"submit"] { appearance=
+: button; }
+
+fieldset { padding: 0.35em 0.75em 0.625em; }
+
+legend { box-sizing: border-box; color: inherit; display: table; max-width:=
+ 100%; padding: 0px; white-space: normal; }
+
+progress { vertical-align: baseline; }
+
+textarea { overflow: auto; }
+
+[type=3D"checkbox"], [type=3D"radio"] { box-sizing: border-box; padding: 0p=
+x; }
+
+[type=3D"number"]::-webkit-inner-spin-button, [type=3D"number"]::-webkit-ou=
+ter-spin-button { height: auto; }
+
+[type=3D"search"] { appearance: textfield; outline-offset: -2px; }
+
+[type=3D"search"]::-webkit-search-decoration { appearance: none; }
+
+::-webkit-file-upload-button { appearance: button; font: inherit; }
+
+details { display: block; }
+
+summary { display: list-item; }
+
+template { display: none; }
+
+[hidden] { display: none; }
+------MultipartBoundary--WPRNeJfft0SbviybhTwCIiDH5JdFSK61VUsj2WUTRT------
